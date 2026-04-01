@@ -1,0 +1,1461 @@
+make,model,price,mileage,price_range,mileage_range,Year,Use_Type
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2023,Used
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2024,New
+Mercedes-Benz,E-Class,69800,2585,Average,Low,2019,Used
+Mercedes-Benz,CLE 300,74770,13,Average,Low,2022,New
+Mercedes-Benz,CLE 300,76805,9,Average,Low,2023,New
+Mercedes-Benz,E-Class,27998,44981,Moderate,Low,2020,New
+Mercedes-Benz,S-Class,17591,121455,Moderate,Average,2018,New
+Mercedes-Benz,E-Class,24998,51709,Moderate,Moderate,2020,Used
+Mercedes-Benz,S-Class,137105,10,above-avg,Low,2017,Used
+Mercedes-Benz,CLE 300,74890,7,Average,Low,2019,Used
+Mercedes-Benz,S-Class,83998,16562,Average,Low,2020,New
+Mercedes-Benz,E-Class,27380,59932,Moderate,Moderate,2015,New
+Mercedes-Benz,CLE 300,68030,5,Average,Low,2019,Used
+Mercedes-Benz,E-Class,19995,101086,Moderate,Average,2019,Used
+Mercedes-Benz,S-Class,13500,74506,Moderate,Moderate,2025,New
+Mercedes-Benz,S-Class,58999,70238,Average,Moderate,2017,Used
+Mercedes-Benz,E-Class,20995,77335,Moderate,Moderate,2023,New
+Mercedes-Benz,E-Class,24995,89461,Moderate,Moderate,2019,New
+Mercedes-Benz,S-Class,39961,59268,Moderate,Moderate,2023,New
+Mercedes-Benz,E-Class,22988,81399,Moderate,Moderate,2012,Used
+Mercedes-Benz,AMG GLA 35,50996,2590,Average,Low,2012,New
+Mercedes-Benz,EQB 350,21887,48209,Moderate,Low,2024,New
+Mercedes-Benz,GLB 250,25000,48073,Moderate,Low,2013,Used
+Mercedes-Benz,AMG GLA 35,30444,30160,Moderate,Low,2012,Used
+Mercedes-Benz,GLE 350,37998,51127,Moderate,Moderate,2024,New
+Mercedes-Benz,E-Class,55998,14643,Average,Low,2016,Used
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2014,Used
+Mercedes-Benz,EQB 350,41999,907,Moderate,Low,2026,Used
+Mercedes-Benz,AMG GLB 35,35990,32299,Moderate,Low,2013,New
+Mercedes-Benz,AMG SL 55,82999,894,Average,Low,2023,Used
+Mercedes-Benz,AMG S 63 E,174999,5413,dear,Low,2024,Used
+Mercedes-Benz,AMG CLA 35,50490,3253,Average,Low,2016,Used
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2018,New
+Mercedes-Benz,GLS 580,68477,20996,Average,Low,2015,Used
+Mercedes-Benz,AMG GLA 35,67720,10,Average,Low,2014,New
+Mercedes-Benz,GLB 250,25900,60286,Moderate,Moderate,2020,New
+Mercedes-Benz,Sprinter 3500,76463,2986,Average,Low,2017,New
+Mercedes-Benz,Sprinter 3500,61300,369,Average,Low,2013,New
+Mercedes-Benz,AMG SLC 43,31274,16380,Moderate,Low,2014,New
+Mercedes-Benz,Sprinter 2500,89453,7,Average,Low,2024,New
+Mercedes-Benz,AMG GLE 53,77668,4067,Average,Low,2019,New
+Mercedes-Benz,C-Class,53977,2252,Average,Low,2019,Used
+Mercedes-Benz,GLB 250,44990,3167,Moderate,Low,2019,Used
+Mercedes-Benz,GLE 350,36699,50186,Moderate,Moderate,2019,Used
+Mercedes-Benz,GLC 300,49426,34240,Moderate,Low,2013,New
+Mercedes-Benz,AMG GLE 53,88988,4800,Average,Low,2014,Used
+Mercedes-Benz,GLE 450,72211,2673,Average,Low,2022,Used
+Mercedes-Benz,GLS 450,19990,75865,Moderate,Moderate,2016,Used
+Mercedes-Benz,AMG GLE 53,64945,35508,Average,Low,2021,Used
+Mercedes-Benz,AMG C 43,44998,21833,Moderate,Low,2019,New
+Mercedes-Benz,A-Class,26998,29415,Moderate,Low,2014,Used
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2014,Used
+Mercedes-Benz,GLB 250,55305,10,Average,Low,2022,New
+Mercedes-Benz,GLE 350,30348,51818,Moderate,Moderate,2013,Used
+Mercedes-Benz,GLC 300,45977,2723,Moderate,Low,2014,New
+Mercedes-Benz,GLS 450,73285,14313,Average,Low,2018,New
+Mercedes-Benz,Sprinter 2500,59799,8,Average,Low,2023,New
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2015,New
+Mercedes-Benz,C-Class,38495,13821,Moderate,Low,2024,New
+Mercedes-Benz,GLE 450,71499,3026,Average,Low,2017,Used
+Mercedes-Benz,GLE 350,39555,39246,Moderate,Low,2018,New
+Mercedes-Benz,GLB 250,52380,3843,Average,Low,2018,New
+Mercedes-Benz,Sprinter 2500,61576,15043,Average,Low,2021,Used
+Mercedes-Benz,GLC 300,34250,36960,Moderate,Low,2018,Used
+Mercedes-Benz,GLC 300,55499,3539,Average,Low,2018,New
+Mercedes-Benz,GLE 350,30599,76350,Moderate,Moderate,2014,New
+Mercedes-Benz,GLE 350,61477,3954,Average,Low,2017,New
+Mercedes-Benz,GLS 450,82739,9089,Average,Low,2023,Used
+Mercedes-Benz,GLE 350,49999,35245,Moderate,Low,2012,Used
+Mercedes-Benz,GLB 250,46477,1444,Moderate,Low,2017,New
+Mercedes-Benz,GLE 350,62974,1962,Average,Low,2017,Used
+Mercedes-Benz,GLB 250,30685,38236,Moderate,Low,2024,New
+Mercedes-Benz,GLC 300,22899,54185,Moderate,Moderate,2012,New
+Mercedes-Benz,GLC 350e,67770,2439,Average,Low,2022,New
+Mercedes-Benz,EQE 350,48866,4551,Moderate,Low,2013,Used
+Mercedes-Benz,GLE 550e,22998,36235,Moderate,Low,2018,Used
+Mercedes-Benz,GLC 300,38998,25094,Moderate,Low,2023,Used
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2024,New
+Mercedes-Benz,CLA 250,25310,57353,Moderate,Moderate,2012,New
+Mercedes-Benz,GLE 350,22530,108071,Moderate,Average,2014,Used
+Mercedes-Benz,GLB 250,47999,4329,Moderate,Low,2013,New
+Mercedes-Benz,GLC 300,37795,28858,Moderate,Low,2018,New
+Mercedes-Benz,GLC 300,25685,57634,Moderate,Moderate,2016,New
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2019,New
+Mercedes-Benz,GLC 300,30500,62983,Moderate,Moderate,2024,New
+Mercedes-Benz,EQB 300,39999,6226,Moderate,Low,2026,New
+Mercedes-Benz,GLB 250,24900,50894,Moderate,Moderate,2015,New
+Mercedes-Benz,AMG GLE 53,95155,10,Average,Low,2018,Used
+Mercedes-Benz,GLE 350,74685,8,Average,Low,2021,Used
+Mercedes-Benz,GLC 300,57235,898,Average,Low,2017,New
+Mercedes-Benz,AMG GLE 53,97950,6,Average,Low,2025,Used
+Mercedes-Benz,GLE 450e,67999,7509,Average,Low,2021,Used
+Mercedes-Benz,C-Class,58655,8,Average,Low,2016,New
+Mercedes-Benz,GLA 250,51355,10,Average,Low,2026,New
+Mercedes-Benz,GLA-Class,12987,97283,Moderate,Moderate,2025,New
+Mercedes-Benz,C-Class,61335,14,Average,Low,2019,New
+Mercedes-Benz,GLB 250,49820,10,Moderate,Low,2020,New
+Mercedes-Benz,AMG CLA 35,36111,27861,Moderate,Low,2012,New
+Mercedes-Benz,AMG GLC 43,72875,11,Average,Low,2025,Used
+Mercedes-Benz,GLB 250,33990,15567,Moderate,Low,2013,Used
+Mercedes-Benz,AMG GLC 43,80280,7,Average,Low,2026,New
+Mercedes-Benz,GLC 300,21998,47579,Moderate,Low,2013,New
+Mercedes-Benz,S-Class,63998,36946,Average,Low,2012,New
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2019,New
+Mercedes-Benz,GLE 350,68765,8,Average,Low,2016,New
+Mercedes-Benz,Sprinter 2500,43333,13112,Moderate,Low,2023,Used
+Mercedes-Benz,E-Class,75010,13,Average,Low,2025,Used
+Mercedes-Benz,GLE 350,79735,10,Average,Low,2014,New
+Mercedes-Benz,GLE 580,69999,15020,Average,Low,2025,New
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2012,New
+Mercedes-Benz,GLE 350,75230,7,Average,Low,2024,Used
+Mercedes-Benz,EQS 580,42887,30459,Moderate,Low,2020,Used
+Mercedes-Benz,AMG CLE 53,91270,8,Average,Low,2026,Used
+Mercedes-Benz,GLB 250,46317,1865,Moderate,Low,2022,Used
+Mercedes-Benz,GLC 350e,56999,3268,Average,Low,2014,Used
+Mercedes-Benz,AMG C 43,44500,20154,Moderate,Low,2013,New
+Mercedes-Benz,GL-Class,12897,94500,Moderate,Moderate,2020,Used
+Mercedes-Benz,EQS 580,67999,22569,Average,Low,2019,Used
+Mercedes-Benz,GLE 580,76667,12234,Average,Low,2016,New
+Mercedes-Benz,Sprinter 2500,62108,342,Average,Low,2013,Used
+Mercedes-Benz,E-Class,80055,10,Average,Low,2022,Used
+Mercedes-Benz,Sprinter 4500,64228,10578,Average,Low,2018,Used
+Mercedes-Benz,AMG GLC 43,79250,11,Average,Low,2014,Used
+Mercedes-Benz,GLS 450,96885,0,Average,Low,2013,Used
+Mercedes-Benz,EQE 350,39967,17738,Moderate,Low,2018,New
+Mercedes-Benz,GLC 300,59990,10,Average,Low,2018,Used
+Mercedes-Benz,AMG C 43,35998,42677,Moderate,Low,2020,Used
+Mercedes-Benz,C-Class,37998,9575,Moderate,Low,2024,New
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2020,New
+Mercedes-Benz,GLB 250,51095,18,Average,Low,2025,Used
+Mercedes-Benz,C-Class,56220,15,Average,Low,2020,New
+Mercedes-Benz,GLA 250,43926,2701,Moderate,Low,2026,New
+Mercedes-Benz,Sprinter 2500,54921,171,Average,Low,2025,New
+Mercedes-Benz,EQS 580,43887,47017,Moderate,Low,2026,Used
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2017,Used
+Mercedes-Benz,AMG E 53,101095,2158,above-avg,Low,2018,Used
+Mercedes-Benz,C-Class,43999,8257,Moderate,Low,2014,Used
+Mercedes-Benz,C-Class,37395,15230,Moderate,Low,2026,Used
+Mercedes-Benz,GLB 250,37887,13212,Moderate,Low,2015,New
+Mercedes-Benz,AMG C 43,68355,14,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,61015,10,Average,Low,2020,Used
+Mercedes-Benz,GLE 350,74550,10,Average,Low,2021,Used
+Mercedes-Benz,EQB 300,45290,1713,Moderate,Low,2013,New
+Mercedes-Benz,C-Class,36777,13013,Moderate,Low,2016,New
+Mercedes-Benz,GLE 350,55985,6123,Average,Low,2023,Used
+Mercedes-Benz,C-Class,61535,3231,Average,Low,2019,Used
+Mercedes-Benz,AMG GLC 43,72360,530,Average,Low,2022,New
+Mercedes-Benz,GLC 300,55170,10,Average,Low,2026,New
+Mercedes-Benz,GLS 450,106670,5,above-avg,Low,2019,Used
+Mercedes-Benz,C-Class,43469,6763,Moderate,Low,2015,New
+Mercedes-Benz,AMG GLE 53,73999,7976,Average,Low,2026,Used
+Mercedes-Benz,Sprinter 2500,58999,4975,Average,Low,2013,Used
+Mercedes-Benz,AMG C 43,35998,42677,Moderate,Low,2020,Used
+Mercedes-Benz,AMG GLC 43,32998,59911,Moderate,Moderate,2026,Used
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2023,Used
+Mercedes-Benz,CLE 450,64999,15312,Average,Low,2014,New
+Mercedes-Benz,AMG GLC 43,35270,57826,Moderate,Moderate,2022,New
+Mercedes-Benz,CLE 450,67600,8753,Average,Low,2020,Used
+Mercedes-Benz,CLA 250,48905,1155,Moderate,Low,2014,New
+Mercedes-Benz,GLE 350,36190,48244,Moderate,Low,2014,New
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2019,New
+Mercedes-Benz,GLA 250,49745,9,Moderate,Low,2019,New
+Mercedes-Benz,M-Class,11898,92325,Moderate,Moderate,2012,Used
+Mercedes-Benz,GLB 250,21525,61400,Moderate,Moderate,2019,New
+Mercedes-Benz,GLS 450,87311,1507,Average,Low,2015,Used
+Mercedes-Benz,GLS 450,50799,29837,Average,Low,2014,New
+Mercedes-Benz,GLS 450,71803,12410,Average,Low,2016,Used
+Mercedes-Benz,GLE 450,78100,655,Average,Low,2026,New
+Mercedes-Benz,AMG GLC 43,66999,8183,Average,Low,2012,Used
+Mercedes-Benz,GLE 450,62800,19683,Average,Low,2018,Used
+Mercedes-Benz,Sprinter 2500,54977,8109,Average,Low,2017,Used
+Mercedes-Benz,GLS 450,86990,5936,Average,Low,2018,New
+Mercedes-Benz,GLB 250,30995,31214,Moderate,Low,2021,Used
+Mercedes-Benz,SL-Class,23988,21550,Moderate,Low,2015,New
+Mercedes-Benz,GLS 450,87977,3037,Average,Low,2021,New
+Mercedes-Benz,AMG CLE 53,74800,11514,Average,Low,2026,Used
+Mercedes-Benz,CLE 300,78040,3065,Average,Low,2024,New
+Mercedes-Benz,GLE 350,37700,59058,Moderate,Moderate,2015,Used
+Mercedes-Benz,AMG GT 63,81500,46144,Average,Low,2024,New
+Mercedes-Benz,GLA 250,31998,14689,Moderate,Low,2015,New
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2021,Used
+Mercedes-Benz,C-Class,23995,47000,Moderate,Low,2020,New
+Mercedes-Benz,GLA 250,41798,1826,Moderate,Low,2016,New
+Mercedes-Benz,CLA 250,31595,27043,Moderate,Low,2022,New
+Mercedes-Benz,CLA 250,47477,2466,Moderate,Low,2013,Used
+Mercedes-Benz,C-Class,19987,37093,Moderate,Low,2020,New
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2025,New
+Mercedes-Benz,C-Class,39995,12799,Moderate,Low,2013,Used
+Mercedes-Benz,GLA 250,49345,788,Moderate,Low,2024,Used
+Mercedes-Benz,C-Class,29587,45325,Moderate,Low,2023,New
+Mercedes-Benz,CLA 250,29887,12104,Moderate,Low,2022,New
+Mercedes-Benz,CLE 450,80075,5,Average,Low,2014,Used
+Mercedes-Benz,CLA 250,33565,32305,Moderate,Low,2026,Used
+Mercedes-Benz,GLE 450,78615,8,Average,Low,2018,Used
+Mercedes-Benz,C-Class,28499,48284,Moderate,Low,2020,New
+Mercedes-Benz,GLC 300,28444,24664,Moderate,Low,2015,New
+Mercedes-Benz,GLC 350e,53749,705,Average,Low,2015,Used
+Mercedes-Benz,CLA 250,45999,3323,Moderate,Low,2021,Used
+Mercedes-Benz,GLC 300,62770,10,Average,Low,2019,Used
+Mercedes-Benz,GLC 300,47990,8022,Moderate,Low,2026,Used
+Mercedes-Benz,GLC 300,29994,23290,Moderate,Low,2017,New
+Mercedes-Benz,GLE 350,32210,58263,Moderate,Moderate,2019,New
+Mercedes-Benz,GLE 450,75805,6,Average,Low,2023,New
+Mercedes-Benz,GLC 300,25395,74052,Moderate,Moderate,2015,New
+Mercedes-Benz,Maybach GLS 600,129900,4630,above-avg,Low,2020,New
+Mercedes-Benz,C-Class,20998,84408,Moderate,Moderate,2022,New
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2017,Used
+Mercedes-Benz,CLA 250,20600,61207,Moderate,Moderate,2014,Used
+Mercedes-Benz,GLA 250,47999,2465,Moderate,Low,2022,New
+Mercedes-Benz,CLA 250,33909,7396,Moderate,Low,2016,New
+Mercedes-Benz,GLS 450,30999,76355,Moderate,Moderate,2026,New
+Mercedes-Benz,GLB 250,27700,24701,Moderate,Low,2023,Used
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2020,New
+Mercedes-Benz,CLA 250,46990,27253,Moderate,Low,2017,New
+Mercedes-Benz,GLE 450,81130,8,Average,Low,2022,Used
+Mercedes-Benz,Sprinter 2500,113900,20519,above-avg,Low,2019,New
+Mercedes-Benz,GLA 250,22999,46376,Moderate,Low,2022,New
+Mercedes-Benz,GLA 250,13777,98329,Moderate,Moderate,2018,Used
+Mercedes-Benz,AMG EQE,69999,6477,Average,Low,2013,New
+Mercedes-Benz,GLC 300,63165,9,Average,Low,2023,New
+Mercedes-Benz,EQB 300,27444,23312,Moderate,Low,2015,New
+Mercedes-Benz,GLE 450,82155,1079,Average,Low,2016,New
+Mercedes-Benz,GLB 250,28499,34498,Moderate,Low,2014,Used
+Mercedes-Benz,GLC 300,29400,25915,Moderate,Low,2022,New
+Mercedes-Benz,GLS 450,93255,8,Average,Low,2022,New
+Mercedes-Benz,GLE 350,28691,64427,Moderate,Moderate,2023,New
+Mercedes-Benz,GLE 350,45695,41022,Moderate,Low,2014,New
+Mercedes-Benz,C-Class,12887,71480,Moderate,Moderate,2023,New
+Mercedes-Benz,GLC 300,55945,10663,Average,Low,2013,Used
+Mercedes-Benz,AMG CLA 45,57908,7779,Average,Low,2013,Used
+Mercedes-Benz,GLA 250,37998,2700,Moderate,Low,2014,Used
+Mercedes-Benz,AMG G 63,149500,17944,above-avg,Low,2015,New
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2024,Used
+Mercedes-Benz,A-Class,20995,36650,Moderate,Low,2022,Used
+Mercedes-Benz,AMG CLA 45,26988,65324,Moderate,Moderate,2020,Used
+Mercedes-Benz,GLK-Class,6458,156865,Cheap,Average,2025,New
+Mercedes-Benz,GLK-Class,11983,109257,Moderate,Average,2016,Used
+Mercedes-Benz,AMG GT 53,69495,32130,Average,Low,2013,New
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2018,Used
+Mercedes-Benz,AMG SLC 43,31888,30932,Moderate,Low,2023,Used
+Mercedes-Benz,CLS 450,34983,37748,Moderate,Low,2023,New
+Mercedes-Benz,A-Class,22988,47332,Moderate,Low,2020,Used
+Mercedes-Benz,A-Class,18999,68467,Moderate,Moderate,2016,New
+Mercedes-Benz,A-Class,27220,31417,Moderate,Low,2023,New
+Mercedes-Benz,A-Class,24977,37770,Moderate,Low,2015,New
+Mercedes-Benz,EQS 450+,34995,39490,Moderate,Low,2019,Used
+Mercedes-Benz,AMG CLA,23800,68094,Moderate,Moderate,2021,Used
+Mercedes-Benz,SLC 300,31998,28688,Moderate,Low,2012,New
+Mercedes-Benz,EQS 450+,35900,39246,Moderate,Low,2013,New
+Mercedes-Benz,AMG CLA 45,25995,65801,Moderate,Moderate,2017,Used
+Mercedes-Benz,Sprinter 3500,67900,39450,Average,Low,2019,Used
+Mercedes-Benz,SLC 300,19595,80688,Moderate,Moderate,2018,New
+Mercedes-Benz,EQB 350,30299,20149,Moderate,Low,2018,Used
+Mercedes-Benz,AMG GLE 43,36998,41013,Moderate,Low,2019,New
+Mercedes-Benz,AMG GLA 45,26595,51014,Moderate,Moderate,2020,New
+Mercedes-Benz,AMG GLA 35,29888,31402,Moderate,Low,2025,New
+Mercedes-Benz,AMG GT,385500,6339,Fortune,Low,2025,Used
+Mercedes-Benz,S-Class,41998,67079,Moderate,Moderate,2014,New
+Mercedes-Benz,GLS 450,70550,13126,Average,Low,2016,New
+Mercedes-Benz,GLE-Class,29982,58669,Moderate,Moderate,2024,New
+Mercedes-Benz,AMG GLA 45,30888,58446,Moderate,Moderate,2026,New
+Mercedes-Benz,AMG C 43,23999,112183,Moderate,Average,2020,New
+Mercedes-Benz,GLS 550,27500,54800,Moderate,Moderate,2013,Used
+Mercedes-Benz,AMG GLA 35,63070,10,Average,Low,2021,New
+Mercedes-Benz,AMG CLA 35,35489,18007,Moderate,Low,2019,New
+Mercedes-Benz,AMG GLE 43,31949,68736,Moderate,Moderate,2023,New
+Mercedes-Benz,GLS 450,16839,112046,Moderate,Average,2015,Used
+Mercedes-Benz,Sprinter 3500,34995,95562,Moderate,Moderate,2018,Used
+Mercedes-Benz,AMG CLA 45,27995,83102,Moderate,Moderate,2019,New
+Mercedes-Benz,AMG SLC 43,27995,42999,Moderate,Low,2023,Used
+Mercedes-Benz,CLA-Class,10500,129364,Moderate,Average,2016,New
+Mercedes-Benz,GLE-Class,29991,45395,Moderate,Low,2018,Used
+Mercedes-Benz,CLK-Class,12945,49099,Moderate,Low,2025,New
+Mercedes-Benz,AMG CLA 35,47990,3757,Moderate,Low,2025,Used
+Mercedes-Benz,CLA-Class,9888,116621,Cheap,Average,2018,New
+Mercedes-Benz,SLK-Class,16295,57280,Moderate,Moderate,2018,Used
+Mercedes-Benz,SLK-Class,16995,79413,Moderate,Moderate,2019,Used
+Mercedes-Benz,AMG CLA 35,54306,1380,Average,Low,2012,Used
+Mercedes-Benz,SLK-Class,17988,51008,Moderate,Moderate,2013,New
+Mercedes-Benz,M-Class,8495,146342,Cheap,Average,2016,Used
+Mercedes-Benz,C-Class,45483,4853,Moderate,Low,2025,New
+Mercedes-Benz,AMG GLC 43,29950,28122,Moderate,Low,2014,New
+Mercedes-Benz,C-Class,21998,56813,Moderate,Moderate,2022,New
+Mercedes-Benz,GLA 250,37998,4095,Moderate,Low,2013,Used
+Mercedes-Benz,GLC 300,14995,91931,Moderate,Moderate,2022,Used
+Mercedes-Benz,GLB 250,52030,15,Average,Low,2023,New
+Mercedes-Benz,Sprinter 2500,57452,1,Average,Low,2024,Used
+Mercedes-Benz,GLB 250,41893,4738,Moderate,Low,2014,Used
+Mercedes-Benz,Sprinter 2500,70164,0,Average,Low,2020,New
+Mercedes-Benz,M-Class,10990,107344,Moderate,Average,2017,New
+Mercedes-Benz,Sprinter 3500,109991,1702,above-avg,Low,2016,New
+Mercedes-Benz,M-Class,10650,116290,Moderate,Average,2013,Used
+Mercedes-Benz,GLE 350,17888,71525,Moderate,Moderate,2018,New
+Mercedes-Benz,Sprinter,9945,179668,Cheap,Average,2017,Used
+Mercedes-Benz,M-Class,19991,102897,Moderate,Average,2026,New
+Mercedes-Benz,AMG GLC 43,50648,15050,Average,Low,2016,Used
+Mercedes-Benz,GLB 250,52020,20,Average,Low,2016,Used
+Mercedes-Benz,GLE 350,56904,5671,Average,Low,2024,Used
+Mercedes-Benz,560,42990,49068,Moderate,Low,2015,New
+Mercedes-Benz,GLA-Class,10791,109140,Moderate,Average,2015,New
+Mercedes-Benz,M-Class,8799,134207,Cheap,Average,2019,New
+Mercedes-Benz,GLE 350,55499,12445,Average,Low,2019,Used
+Mercedes-Benz,GLC 300,36250,27842,Moderate,Low,2015,New
+Mercedes-Benz,Sprinter 3500XD,99800,29777,Average,Low,2016,Used
+Mercedes-Benz,Sprinter 3500,99888,35452,Average,Low,2012,Used
+Mercedes-Benz,SL-Class,38800,29364,Moderate,Low,2014,New
+Mercedes-Benz,GLE 350,38998,35804,Moderate,Low,2017,Used
+Mercedes-Benz,AMG E 63,126590,5787,above-avg,Low,2017,New
+Mercedes-Benz,GLB 250,27394,33683,Moderate,Low,2019,Used
+Mercedes-Benz,SLK-Class,14549,70834,Moderate,Moderate,2026,Used
+Mercedes-Benz,GLB 250,46630,7034,Moderate,Low,2019,Used
+Mercedes-Benz,GLE 350,26250,73815,Moderate,Moderate,2025,New
+Mercedes-Benz,Sprinter,14999,505109,Moderate,Extreme,2022,Used
+Mercedes-Benz,EQE 350,37406,24686,Moderate,Low,2020,Used
+Mercedes-Benz,GLB 250,47991,4776,Moderate,Low,2025,Used
+Mercedes-Benz,GLC 300,15888,99165,Moderate,Moderate,2024,New
+Mercedes-Benz,GLE 350,60983,4032,Average,Low,2014,New
+Mercedes-Benz,GLC 300,18495,82964,Moderate,Moderate,2021,Used
+Mercedes-Benz,GLA-Class,8500,174049,Cheap,Average,2021,New
+Mercedes-Benz,GLB 250,39998,9351,Moderate,Low,2025,New
+Mercedes-Benz,EQE 350,37990,26506,Moderate,Low,2015,Used
+Mercedes-Benz,GLC 300,46893,5156,Moderate,Low,2025,New
+Mercedes-Benz,C-Class,14985,78117,Moderate,Moderate,2016,New
+Mercedes-Benz,AMG CLA 35,59290,7,Average,Low,2023,Used
+Mercedes-Benz,GLC 300,16995,78916,Moderate,Moderate,2023,New
+Mercedes-Benz,C-Class,57920,7,Average,Low,2018,New
+Mercedes-Benz,M-Class,8999,123324,Cheap,Average,2019,New
+Mercedes-Benz,M-Class,12995,127818,Moderate,Average,2015,New
+Mercedes-Benz,M-Class,8970,70886,Cheap,Moderate,2025,New
+Mercedes-Benz,GLC 300,15886,86957,Moderate,Moderate,2021,New
+Mercedes-Benz,AMG GT,60000,73292,Average,Moderate,2026,New
+Mercedes-Benz,GL-Class,22998,56148,Moderate,Moderate,2016,New
+Mercedes-Benz,M-Class,12900,92254,Moderate,Moderate,2014,New
+Mercedes-Benz,M-Class,11500,113198,Moderate,Average,2017,New
+Mercedes-Benz,GLB 250,40744,4883,Moderate,Low,2022,Used
+Mercedes-Benz,Sprinter 3500XD,86900,18690,Average,Low,2023,New
+Mercedes-Benz,Sprinter 2500,53991,5812,Average,Low,2018,New
+Mercedes-Benz,GLC 300,43998,9787,Moderate,Low,2021,Used
+Mercedes-Benz,Sprinter 2500,18995,117413,Moderate,Average,2014,New
+Mercedes-Benz,GLS 450,72149,11437,Average,Low,2016,New
+Mercedes-Benz,C-Class,58335,10,Average,Low,2013,New
+Mercedes-Benz,CLA 250,17995,58820,Moderate,Moderate,2022,Used
+Mercedes-Benz,GLA-Class,11480,90072,Moderate,Moderate,2023,Used
+Mercedes-Benz,GLB 250,53080,0,Average,Low,2024,New
+Mercedes-Benz,SL-Class,11950,78009,Moderate,Moderate,2024,New
+Mercedes-Benz,GLS 450,89491,6271,Average,Low,2016,Used
+Mercedes-Benz,AMG GLC 43,76060,7,Average,Low,2025,New
+Mercedes-Benz,GLS 450,19799,79753,Moderate,Moderate,2013,Used
+Mercedes-Benz,GLE 350,71630,8,Average,Low,2019,New
+Mercedes-Benz,GLE 350,19985,77025,Moderate,Moderate,2017,Used
+Mercedes-Benz,GLE 350,21991,41028,Moderate,Low,2013,New
+Mercedes-Benz,GLC 300,21998,46085,Moderate,Low,2023,New
+Mercedes-Benz,Sprinter,12995,160998,Moderate,Average,2021,New
+Mercedes-Benz,EQB 250,26999,37472,Moderate,Low,2018,Used
+Mercedes-Benz,GLS 450,81398,7349,Average,Low,2019,New
+Mercedes-Benz,GLE 350,38998,35804,Moderate,Low,2015,Used
+Mercedes-Benz,EQB 250,35504,12103,Moderate,Low,2020,New
+Mercedes-Benz,Sprinter 2500,72420,6,Average,Low,2024,New
+Mercedes-Benz,AMG GLB 35,65235,10,Average,Low,2013,Used
+Mercedes-Benz,GLE 350,51990,12721,Average,Low,2014,New
+Mercedes-Benz,AMG GLC 43,82260,9,Average,Low,2024,Used
+Mercedes-Benz,GLE 450,30995,81500,Moderate,Moderate,2022,Used
+Mercedes-Benz,CLE 300,61306,11032,Average,Low,2014,New
+Mercedes-Benz,GLC 300,21998,43902,Moderate,Low,2014,New
+Mercedes-Benz,GLA 250,56335,9,Average,Low,2013,Used
+Mercedes-Benz,AMG GLC 43,74445,7,Average,Low,2020,New
+Mercedes-Benz,GLS 450,59900,29387,Average,Low,2017,Used
+Mercedes-Benz,GLC 300,57885,13,Average,Low,2016,Used
+Mercedes-Benz,GLE 350,66635,6540,Average,Low,2023,Used
+Mercedes-Benz,GLB 250,24977,59694,Moderate,Moderate,2016,Used
+Mercedes-Benz,GLS 450,101750,8,above-avg,Low,2020,New
+Mercedes-Benz,C-Class,54490,9,Average,Low,2018,Used
+Mercedes-Benz,GLC 300,32340,25935,Moderate,Low,2026,New
+Mercedes-Benz,CLA 250,58085,11,Average,Low,2018,Used
+Mercedes-Benz,AMG GLC 43,77110,12,Average,Low,2018,Used
+Mercedes-Benz,GL-Class,9995,98300,Cheap,Moderate,2020,Used
+Mercedes-Benz,CLA 250,38944,4750,Moderate,Low,2022,New
+Mercedes-Benz,C-Class,55190,12,Average,Low,2025,New
+Mercedes-Benz,GLE 400,20998,77903,Moderate,Moderate,2023,Used
+Mercedes-Benz,GLE 350,38998,35804,Moderate,Low,2017,Used
+Mercedes-Benz,AMG GLC 43,77960,0,Average,Low,2018,Used
+Mercedes-Benz,GLB 250,33549,21708,Moderate,Low,2022,New
+Mercedes-Benz,GLE 580,81306,4046,Average,Low,2020,New
+Mercedes-Benz,C-Class,19995,38000,Moderate,Low,2014,Used
+Mercedes-Benz,SL-Class,38800,33447,Moderate,Low,2017,Used
+Mercedes-Benz,GLC 300,23984,61510,Moderate,Moderate,2019,New
+Mercedes-Benz,EQE 350,49888,5484,Moderate,Low,2018,Used
+Mercedes-Benz,GLA 250,41991,3883,Moderate,Low,2019,New
+Mercedes-Benz,C-Class,59880,0,Average,Low,2025,Used
+Mercedes-Benz,EQE 350,36580,25126,Moderate,Low,2023,Used
+Mercedes-Benz,C-Class,11928,102592,Moderate,Average,2022,New
+Mercedes-Benz,GLA 250,47885,17,Moderate,Low,2025,Used
+Mercedes-Benz,GLE 450e,71206,4248,Average,Low,2023,New
+Mercedes-Benz,GLA 250,44250,7534,Moderate,Low,2015,Used
+Mercedes-Benz,E-Class,68405,0,Average,Low,2015,New
+Mercedes-Benz,EQS 580,42982,43042,Moderate,Low,2025,Used
+Mercedes-Benz,GLC 350e,68720,10,Average,Low,2021,New
+Mercedes-Benz,GLC 300,16995,74961,Moderate,Moderate,2019,New
+Mercedes-Benz,AMG GLC 43,64000,10434,Average,Low,2013,Used
+Mercedes-Benz,CLE 450,54209,25085,Average,Low,2013,New
+Mercedes-Benz,C-Class,36291,22051,Moderate,Low,2024,Used
+Mercedes-Benz,CLA 250,49005,8,Moderate,Low,2022,Used
+Mercedes-Benz,C-Class,21998,56813,Moderate,Moderate,2021,Used
+Mercedes-Benz,GLC 300,42998,41765,Moderate,Low,2017,New
+Mercedes-Benz,C-Class,15996,103007,Moderate,Average,2014,Used
+Mercedes-Benz,SL-Class,35995,27838,Moderate,Low,2016,Used
+Mercedes-Benz,EQB 300,38893,3055,Moderate,Low,2012,New
+Mercedes-Benz,EQB 300,33999,9826,Moderate,Low,2014,New
+Mercedes-Benz,CLA 250,39991,4116,Moderate,Low,2012,New
+Mercedes-Benz,GLC 300,28990,47609,Moderate,Low,2016,New
+Mercedes-Benz,GLE 450,66499,4859,Average,Low,2025,New
+Mercedes-Benz,AMG GLE 53,59985,46145,Average,Low,2022,New
+Mercedes-Benz,E-Class,73320,17,Average,Low,2025,Used
+Mercedes-Benz,GLE 350,43998,33889,Moderate,Low,2018,New
+Mercedes-Benz,C-Class,13495,87668,Moderate,Moderate,2017,New
+Mercedes-Benz,EQB 300,25421,10064,Moderate,Low,2020,New
+Mercedes-Benz,GLE 450,82850,4,Average,Low,2016,New
+Mercedes-Benz,AMG GLE 53,68999,26896,Average,Low,2022,New
+Mercedes-Benz,GLE 350,40478,32114,Moderate,Low,2020,New
+Mercedes-Benz,GLE 350,77920,0,Average,Low,2014,New
+Mercedes-Benz,GL-Class,8994,101819,Cheap,Average,2017,Used
+Mercedes-Benz,M-Class,13995,83323,Moderate,Moderate,2016,Used
+Mercedes-Benz,AMG GLE 53,80908,7555,Average,Low,2025,New
+Mercedes-Benz,GL-Class,6921,168403,Cheap,Average,2022,New
+Mercedes-Benz,GLA 250,41893,2525,Moderate,Low,2016,Used
+Mercedes-Benz,GLE 350,16590,91389,Moderate,Moderate,2024,Used
+Mercedes-Benz,GLE 450,44998,44637,Moderate,Low,2015,New
+Mercedes-Benz,GLB 250,25998,51166,Moderate,Moderate,2025,New
+Mercedes-Benz,CLE 300,51991,10600,Average,Low,2017,New
+Mercedes-Benz,GL-Class,14300,90062,Moderate,Moderate,2018,Used
+Mercedes-Benz,GLE 450e,69691,8792,Average,Low,2017,Used
+Mercedes-Benz,AMG GLE 53,73791,15289,Average,Low,2013,New
+Mercedes-Benz,GLC 300,52140,1992,Average,Low,2019,Used
+Mercedes-Benz,Sprinter 2500,49978,18979,Moderate,Low,2013,New
+Mercedes-Benz,GLC 350e,67990,10,Average,Low,2020,New
+Mercedes-Benz,GLC 300,15995,118363,Moderate,Average,2016,New
+Mercedes-Benz,AMG GLC 43,34788,44237,Moderate,Low,2016,Used
+Mercedes-Benz,GLE 450,79700,15,Average,Low,2019,New
+Mercedes-Benz,AMG GLC 43,22995,58703,Moderate,Moderate,2015,Used
+Mercedes-Benz,SL-Class,8999,83290,Cheap,Moderate,2020,Used
+Mercedes-Benz,GLE 350,66918,8,Average,Low,2013,New
+Mercedes-Benz,GLS 450,39995,76046,Moderate,Moderate,2014,New
+Mercedes-Benz,GLS 450,95983,1036,Average,Low,2014,New
+Mercedes-Benz,C-Class,40188,3944,Moderate,Low,2017,New
+Mercedes-Benz,GLE 450,72990,5947,Average,Low,2019,Used
+Mercedes-Benz,GLE 450,75983,3613,Average,Low,2022,New
+Mercedes-Benz,Sprinter 2500,55893,5851,Average,Low,2020,New
+Mercedes-Benz,SL-Class,28995,51945,Moderate,Moderate,2022,New
+Mercedes-Benz,C-Class,34995,16689,Moderate,Low,2016,Used
+Mercedes-Benz,GLC 350e,51490,924,Average,Low,2018,Used
+Mercedes-Benz,GLE 400,20998,77903,Moderate,Moderate,2018,Used
+Mercedes-Benz,GLB 250,25998,51166,Moderate,Moderate,2013,Used
+Mercedes-Benz,AMG GLE 53,107010,7,above-avg,Low,2014,New
+Mercedes-Benz,SL-Class,12900,67089,Moderate,Moderate,2018,New
+Mercedes-Benz,GLB 250,27499,37207,Moderate,Low,2017,New
+Mercedes-Benz,Metris,28495,56937,Moderate,Moderate,2018,Used
+Mercedes-Benz,GLB 250,21888,54793,Moderate,Moderate,2017,New
+Mercedes-Benz,C-Class,21850,75509,Moderate,Moderate,2020,Used
+Mercedes-Benz,CLA 250,49285,17,Moderate,Low,2022,Used
+Mercedes-Benz,Sprinter 2500,66950,3744,Average,Low,2019,New
+Mercedes-Benz,C-Class,24803,11616,Moderate,Low,2013,Used
+Mercedes-Benz,GLC 300,19988,86269,Moderate,Moderate,2014,Used
+Mercedes-Benz,AMG CLE 53,90400,0,Average,Low,2026,New
+Mercedes-Benz,GLB 250,19995,100262,Moderate,Average,2018,Used
+Mercedes-Benz,SL-Class,21690,63497,Moderate,Moderate,2016,Used
+Mercedes-Benz,GLE 350,14400,106901,Moderate,Average,2019,New
+Mercedes-Benz,C-Class,35991,26535,Moderate,Low,2023,New
+Mercedes-Benz,AMG CLE 53,94155,21,Average,Low,2013,Used
+Mercedes-Benz,CLA 250,28900,51768,Moderate,Moderate,2023,New
+Mercedes-Benz,Metris,15950,135630,Moderate,Average,2015,Used
+Mercedes-Benz,SL-Class,26788,71372,Moderate,Moderate,2025,Used
+Mercedes-Benz,GLE 350,15995,85399,Moderate,Moderate,2019,Used
+Mercedes-Benz,Metris,15495,99203,Moderate,Moderate,2020,Used
+Mercedes-Benz,CLE 300,46900,15732,Moderate,Low,2015,New
+Mercedes-Benz,AMG GLE 43,34998,82466,Moderate,Moderate,2019,New
+Mercedes-Benz,AMG S 63,79500,46223,Average,Low,2017,Used
+Mercedes-Benz,CLE 300,61893,151,Average,Low,2015,Used
+Mercedes-Benz,C-Class,11990,102208,Moderate,Average,2015,Used
+Mercedes-Benz,C-Class,12999,108239,Moderate,Average,2014,Used
+Mercedes-Benz,GLS 450,83599,3325,Average,Low,2020,Used
+Mercedes-Benz,GLB 250,22990,50293,Moderate,Moderate,2017,New
+Mercedes-Benz,C-Class,20590,35945,Moderate,Low,2015,Used
+Mercedes-Benz,C-Class,35998,23501,Moderate,Low,2025,New
+Mercedes-Benz,C-Class,10337,127154,Moderate,Average,2024,Used
+Mercedes-Benz,GLS 450,77891,14820,Average,Low,2023,Used
+Mercedes-Benz,C-Class,25449,56456,Moderate,Moderate,2013,New
+Mercedes-Benz,GLB 250,22995,60728,Moderate,Moderate,2023,Used
+Mercedes-Benz,GLE 450,89595,0,Average,Low,2014,New
+Mercedes-Benz,AMG CLE 53,86825,6,Average,Low,2014,New
+Mercedes-Benz,E-Class,75840,10,Average,Low,2026,Used
+Mercedes-Benz,GLB 250,24990,51720,Moderate,Moderate,2025,New
+Mercedes-Benz,GLB 250,24370,43260,Moderate,Low,2016,New
+Mercedes-Benz,GLC 300,22426,59122,Moderate,Moderate,2016,New
+Mercedes-Benz,GLE 350,30850,59046,Moderate,Moderate,2023,Used
+Mercedes-Benz,C-Class,10495,122154,Moderate,Average,2025,Used
+Mercedes-Benz,C-Class,18495,85941,Moderate,Moderate,2024,Used
+Mercedes-Benz,GLE 350,28495,78960,Moderate,Moderate,2015,New
+Mercedes-Benz,C-Class,24588,62062,Moderate,Moderate,2017,Used
+Mercedes-Benz,B-Class,11998,40606,Moderate,Low,2024,Used
+Mercedes-Benz,CLA-Class,16998,65813,Moderate,Moderate,2017,New
+Mercedes-Benz,C-Class,19998,54630,Moderate,Moderate,2022,New
+Mercedes-Benz,GLE 350,31991,48364,Moderate,Low,2016,New
+Mercedes-Benz,C-Class,9995,113634,Cheap,Average,2021,New
+Mercedes-Benz,GLE 350,17900,87027,Moderate,Moderate,2026,New
+Mercedes-Benz,GLE 350,37795,48969,Moderate,Low,2017,Used
+Mercedes-Benz,GLE 350,56980,12347,Average,Low,2017,Used
+Mercedes-Benz,C-Class,12314,95454,Moderate,Moderate,2024,New
+Mercedes-Benz,GLS 450,29995,74125,Moderate,Moderate,2019,Used
+Mercedes-Benz,C-Class,23900,42968,Moderate,Low,2018,Used
+Mercedes-Benz,C-Class,19990,51527,Moderate,Moderate,2024,Used
+Mercedes-Benz,C-Class,20425,48302,Moderate,Low,2020,New
+Mercedes-Benz,C-Class,16986,73029,Moderate,Moderate,2012,Used
+Mercedes-Benz,GLE 450,86340,6,Average,Low,2023,Used
+Mercedes-Benz,GLS 450,31477,77492,Moderate,Moderate,2014,Used
+Mercedes-Benz,C-Class,23750,74365,Moderate,Moderate,2022,New
+Mercedes-Benz,C-Class,29888,35918,Moderate,Low,2022,Used
+Mercedes-Benz,C-Class,23950,59305,Moderate,Moderate,2018,New
+Mercedes-Benz,C-Class,11945,119177,Moderate,Average,2022,Used
+Mercedes-Benz,GLC 300,51668,3529,Average,Low,2024,Used
+Mercedes-Benz,GLC 350e,53991,4437,Average,Low,2014,Used
+Mercedes-Benz,GLE 450,43998,38177,Moderate,Low,2019,New
+Mercedes-Benz,CLA 250,27992,29703,Moderate,Low,2019,New
+Mercedes-Benz,B-Class,11998,40606,Moderate,Low,2024,Used
+Mercedes-Benz,AMG E 53,40998,44341,Moderate,Low,2017,New
+Mercedes-Benz,CLE 300,46888,14933,Moderate,Low,2020,New
+Mercedes-Benz,GLS 450,50000,45815,Moderate,Low,2016,Used
+Mercedes-Benz,GLC 300,21950,44215,Moderate,Low,2014,New
+Mercedes-Benz,GLC 300,15495,87826,Moderate,Moderate,2020,New
+Mercedes-Benz,GLA-Class,11990,78413,Moderate,Moderate,2018,New
+Mercedes-Benz,GLE 450,29400,83776,Moderate,Moderate,2017,New
+Mercedes-Benz,AMG GLC 43,30980,61038,Moderate,Moderate,2014,New
+Mercedes-Benz,AMG GLC 43,33888,41022,Moderate,Low,2017,New
+Mercedes-Benz,GLA 250,9990,153087,Cheap,Average,2022,Used
+Mercedes-Benz,GLS 450,70549,20048,Average,Low,2013,New
+Mercedes-Benz,CLS-Class,22950,70983,Moderate,Moderate,2024,Used
+Mercedes-Benz,GLC 300,16481,68348,Moderate,Moderate,2020,Used
+Mercedes-Benz,CLA 250,31991,16174,Moderate,Low,2015,Used
+Mercedes-Benz,GLC 300,39998,9568,Moderate,Low,2019,Used
+Mercedes-Benz,GLC 300,24600,61891,Moderate,Moderate,2019,New
+Mercedes-Benz,GLC 300,30999,40211,Moderate,Low,2014,New
+Mercedes-Benz,GLC 300,27573,38379,Moderate,Low,2021,Used
+Mercedes-Benz,AMG EQE,52888,3604,Average,Low,2022,New
+Mercedes-Benz,CLA 250,19995,98285,Moderate,Moderate,2019,New
+Mercedes-Benz,GLC 300,38495,28034,Moderate,Low,2023,New
+Mercedes-Benz,GLC 300,28995,23848,Moderate,Low,2021,Used
+Mercedes-Benz,GLC 300,15567,101106,Moderate,Average,2026,Used
+Mercedes-Benz,B-Class,11998,40606,Moderate,Low,2013,Used
+Mercedes-Benz,AMG E 53,40998,44341,Moderate,Low,2020,New
+Mercedes-Benz,GLC 300,45000,8541,Moderate,Low,2019,Used
+Mercedes-Benz,CLA 250,16499,59758,Moderate,Moderate,2023,Used
+Mercedes-Benz,CLA 250,21522,60442,Moderate,Moderate,2015,New
+Mercedes-Benz,GLA 250,27908,33043,Moderate,Low,2025,Used
+Mercedes-Benz,CLA 250,18700,48435,Moderate,Low,2014,Used
+Mercedes-Benz,GLC 300,58585,7,Average,Low,2015,Used
+Mercedes-Benz,CLA 250,34990,4926,Moderate,Low,2021,Used
+Mercedes-Benz,GLA 250,20980,56613,Moderate,Moderate,2019,New
+Mercedes-Benz,GLC 300,17490,69175,Moderate,Moderate,2014,New
+Mercedes-Benz,GLE 350,26999,81453,Moderate,Moderate,2019,Used
+Mercedes-Benz,GLA 250,20000,54525,Moderate,Moderate,2020,Used
+Mercedes-Benz,GLA 250,35549,17600,Moderate,Low,2019,Used
+Mercedes-Benz,Sprinter 2500,31795,67047,Moderate,Moderate,2026,New
+Mercedes-Benz,GLA 250,25977,38049,Moderate,Low,2019,New
+Mercedes-Benz,GLA 250,28999,20217,Moderate,Low,2012,Used
+Mercedes-Benz,CLA 250,56285,0,Average,Low,2022,Used
+Mercedes-Benz,C-Class,26131,45402,Moderate,Low,2017,Used
+Mercedes-Benz,C-Class,13474,70748,Moderate,Moderate,2018,Used
+Mercedes-Benz,GLC 300,19991,52970,Moderate,Moderate,2018,New
+Mercedes-Benz,GLS 450,23950,66462,Moderate,Moderate,2014,New
+Mercedes-Benz,GLE 450,92280,6,Average,Low,2023,New
+Mercedes-Benz,C-Class,16990,53849,Moderate,Moderate,2013,Used
+Mercedes-Benz,E-Class,23998,60582,Moderate,Moderate,2024,New
+Mercedes-Benz,GLC 300,33998,41800,Moderate,Low,2014,New
+Mercedes-Benz,CLA 250,14490,78250,Moderate,Moderate,2015,New
+Mercedes-Benz,GLA 250,24495,42370,Moderate,Low,2018,New
+Mercedes-Benz,Sprinter 2500,93888,10429,Average,Low,2018,Used
+Mercedes-Benz,GLA-Class,13450,67302,Moderate,Moderate,2021,New
+Mercedes-Benz,AMG GLS 63,166915,10,dear,Low,2016,New
+Mercedes-Benz,GLC 350e,65735,6,Average,Low,2024,Used
+Mercedes-Benz,AMG GT 43,119350,9,above-avg,Low,2026,Used
+Mercedes-Benz,GLC 300,18980,73323,Moderate,Moderate,2026,Used
+Mercedes-Benz,AMG GLC 43,38995,43300,Moderate,Low,2021,New
+Mercedes-Benz,CLA 250,32998,18300,Moderate,Low,2015,New
+Mercedes-Benz,E-Class,70200,6,Average,Low,2017,New
+Mercedes-Benz,GLA 250,18998,68871,Moderate,Moderate,2021,New
+Mercedes-Benz,Sprinter 2500,49990,1266,Moderate,Low,2021,New
+Mercedes-Benz,Sprinter 4500,49990,5864,Moderate,Low,2025,New
+Mercedes-Benz,GLA 250,13995,63537,Moderate,Moderate,2013,Used
+Mercedes-Benz,R-Class,8967,118378,Cheap,Average,2022,Used
+Mercedes-Benz,GLS 450,102640,0,above-avg,Low,2023,New
+Mercedes-Benz,GLE 350,18959,75341,Moderate,Moderate,2024,Used
+Mercedes-Benz,GLC 300,30998,54119,Moderate,Moderate,2017,New
+Mercedes-Benz,GLC 300,15480,94914,Moderate,Moderate,2018,Used
+Mercedes-Benz,AMG GLE 53,54998,34754,Average,Low,2012,Used
+Mercedes-Benz,GLB 250,30500,30395,Moderate,Low,2017,Used
+Mercedes-Benz,E-Class,23998,60582,Moderate,Moderate,2020,Used
+Mercedes-Benz,GLC 300,21998,38442,Moderate,Low,2014,Used
+Mercedes-Benz,GLK-Class,9995,116831,Cheap,Average,2025,Used
+Mercedes-Benz,CLA-Class,16995,80858,Moderate,Moderate,2020,New
+Mercedes-Benz,GLE-Class,14300,124897,Moderate,Average,2016,Used
+Mercedes-Benz,AMG GLS 63,69991,67955,Average,Moderate,2020,Used
+Mercedes-Benz,Sprinter 3500,26997,127925,Moderate,Average,2013,Used
+Mercedes-Benz,SLK-Class,14985,81401,Moderate,Moderate,2016,New
+Mercedes-Benz,GLS 450,41995,41255,Moderate,Low,2020,Used
+Mercedes-Benz,M-Class,8990,126089,Cheap,Average,2020,Used
+Mercedes-Benz,GLE 350,32995,62269,Moderate,Moderate,2018,New
+Mercedes-Benz,C-Class,14500,115640,Moderate,Average,2017,New
+Mercedes-Benz,GL-Class,12995,93656,Moderate,Moderate,2024,Used
+Mercedes-Benz,Sprinter,10997,144340,Moderate,Average,2024,Used
+Mercedes-Benz,AMG A 35,25995,71659,Moderate,Moderate,2021,New
+Mercedes-Benz,M-Class,12995,135843,Moderate,Average,2018,New
+Mercedes-Benz,Sprinter 2500,29995,194019,Moderate,Average,2024,New
+Mercedes-Benz,GLS 450,36985,54123,Moderate,Moderate,2016,Used
+Mercedes-Benz,C-Class,14995,107838,Moderate,Average,2012,Used
+Mercedes-Benz,GL-Class,15444,102758,Moderate,Average,2023,Used
+Mercedes-Benz,M-Class,13499,85309,Moderate,Moderate,2017,New
+Mercedes-Benz,GLS 450,33523,67098,Moderate,Moderate,2019,Used
+Mercedes-Benz,AMG GLE 43,22795,92814,Moderate,Moderate,2012,Used
+Mercedes-Benz,Sprinter 3500,29995,262858,Moderate,High,2017,New
+Mercedes-Benz,E-Class,23998,60582,Moderate,Moderate,2022,Used
+Mercedes-Benz,GLC 300,21998,38442,Moderate,Low,2014,Used
+Mercedes-Benz,GLE 350,25999,102660,Moderate,Average,2015,Used
+Mercedes-Benz,GL-Class,7998,123245,Cheap,Average,2016,Used
+Mercedes-Benz,Sprinter,12500,103598,Moderate,Average,2022,New
+Mercedes-Benz,C-Class,21061,89964,Moderate,Moderate,2018,Used
+Mercedes-Benz,AMG GLA 35,35995,66943,Moderate,Moderate,2020,New
+Mercedes-Benz,GLC 300,14995,70035,Moderate,Moderate,2013,Used
+Mercedes-Benz,GL-Class,9995,103978,Cheap,Average,2025,New
+Mercedes-Benz,GLS 450,55995,62930,Average,Moderate,2021,New
+Mercedes-Benz,GL-Class,20999,98000,Moderate,Moderate,2015,New
+Mercedes-Benz,Sprinter 2500,19995,103093,Moderate,Average,2018,Used
+Mercedes-Benz,C-Class,10295,81955,Moderate,Moderate,2020,New
+Mercedes-Benz,SL-Class,7900,88266,Cheap,Moderate,2024,Used
+Mercedes-Benz,AMG GLC 43,25495,82566,Moderate,Moderate,2016,New
+Mercedes-Benz,AMG GLC 43,41991,38386,Moderate,Low,2020,New
+Mercedes-Benz,C-Class,16997,128547,Moderate,Average,2016,New
+Mercedes-Benz,GLS 450,58955,26461,Average,Low,2018,Used
+Mercedes-Benz,M-Class,11999,101510,Moderate,Average,2018,Used
+Mercedes-Benz,GL-Class,14490,81183,Moderate,Moderate,2013,New
+Mercedes-Benz,GLS 450,15997,119440,Moderate,Average,2025,Used
+Mercedes-Benz,C-Class,11945,89148,Moderate,Moderate,2022,New
+Mercedes-Benz,GL-Class,13500,114047,Moderate,Average,2016,Used
+Mercedes-Benz,C-Class,9999,122193,Cheap,Average,2019,New
+Mercedes-Benz,GLS 580,68995,26226,Average,Low,2025,New
+Mercedes-Benz,C-Class,41998,22087,Moderate,Low,2021,New
+Mercedes-Benz,C-Class,33991,30814,Moderate,Low,2020,Used
+Mercedes-Benz,GL-Class,7990,125064,Cheap,Average,2018,New
+Mercedes-Benz,C-Class,21995,35885,Moderate,Low,2018,New
+Mercedes-Benz,Sprinter 2500,39999,15800,Moderate,Low,2019,Used
+Mercedes-Benz,Sprinter 2500,28995,187624,Moderate,Average,2015,Used
+Mercedes-Benz,Sprinter 2500,52985,21200,Average,Low,2015,Used
+Mercedes-Benz,GLE 350,33991,61762,Moderate,Moderate,2021,Used
+Mercedes-Benz,C-Class,8350,113914,Cheap,Average,2024,Used
+Mercedes-Benz,C-Class,15795,83010,Moderate,Moderate,2021,Used
+Mercedes-Benz,Sprinter 2500,15950,133679,Moderate,Average,2015,New
+Mercedes-Benz,M-Class,5985,170235,Cheap,Average,2025,New
+Mercedes-Benz,GL-Class,17850,89508,Moderate,Moderate,2023,New
+Mercedes-Benz,C-Class,6999,166395,Cheap,Average,2017,New
+Mercedes-Benz,GL-Class,7999,122135,Cheap,Average,2025,New
+Mercedes-Benz,GLA 250,14497,90760,Moderate,Moderate,2016,Used
+Mercedes-Benz,GLB 250,23497,62831,Moderate,Moderate,2017,New
+Mercedes-Benz,GL-Class,8500,101384,Cheap,Average,2014,Used
+Mercedes-Benz,AMG GLC 43,22399,87570,Moderate,Moderate,2025,Used
+Mercedes-Benz,M-Class,14499,105608,Moderate,Average,2016,Used
+Mercedes-Benz,GLC 300,18892,64906,Moderate,Moderate,2023,Used
+Mercedes-Benz,GLC 300,26995,52424,Moderate,Moderate,2014,Used
+Mercedes-Benz,Sprinter,49999,152045,Moderate,Average,2020,New
+Mercedes-Benz,A-Class,25998,23009,Moderate,Low,2022,New
+Mercedes-Benz,E-Class,40998,37224,Moderate,Low,2021,Used
+Mercedes-Benz,GLS 450,27995,87460,Moderate,Moderate,2018,Used
+Mercedes-Benz,Metris,22985,60653,Moderate,Moderate,2013,Used
+Mercedes-Benz,GLA 250,24985,32087,Moderate,Low,2021,New
+Mercedes-Benz,C-Class,12998,136210,Moderate,Average,2025,Used
+Mercedes-Benz,GLS 450,42995,75145,Moderate,Moderate,2013,New
+Mercedes-Benz,GLC 300,26995,26240,Moderate,Low,2021,New
+Mercedes-Benz,C-Class,23888,65643,Moderate,Moderate,2017,New
+Mercedes-Benz,M-Class,7995,98756,Cheap,Moderate,2015,Used
+Mercedes-Benz,GLS 450,25990,66762,Moderate,Moderate,2017,Used
+Mercedes-Benz,GLC 300,33995,30115,Moderate,Low,2019,Used
+Mercedes-Benz,GLA-Class,11995,69775,Moderate,Moderate,2024,Used
+Mercedes-Benz,Sprinter 2500,19995,100129,Moderate,Average,2015,Used
+Mercedes-Benz,CLA 250,25600,58101,Moderate,Moderate,2020,New
+Mercedes-Benz,GLC 300,13998,97501,Moderate,Moderate,2014,New
+Mercedes-Benz,SL-Class,34850,105304,Moderate,Average,2023,Used
+Mercedes-Benz,C-Class,21650,49687,Moderate,Low,2021,New
+Mercedes-Benz,GLA 250,24299,23271,Moderate,Low,2020,New
+Mercedes-Benz,R-Class,19500,53534,Moderate,Moderate,2013,Used
+Mercedes-Benz,GLC 300,21495,70830,Moderate,Moderate,2016,Used
+Mercedes-Benz,GLC 300,31995,53515,Moderate,Moderate,2013,Used
+Mercedes-Benz,Sprinter,14995,188089,Moderate,Average,2016,New
+Mercedes-Benz,AMG C 43,25995,72902,Moderate,Moderate,2020,New
+Mercedes-Benz,AMG C 43,31998,66947,Moderate,Moderate,2025,Used
+Mercedes-Benz,GLC 300,26998,37319,Moderate,Low,2013,New
+Mercedes-Benz,CLA 250,16495,60780,Moderate,Moderate,2021,Used
+Mercedes-Benz,GL-Class,10900,76893,Moderate,Moderate,2015,New
+Mercedes-Benz,GLE 350,34985,50901,Moderate,Moderate,2025,Used
+Mercedes-Benz,CLA 250,16998,98920,Moderate,Moderate,2015,New
+Mercedes-Benz,GLC 300,16990,70561,Moderate,Moderate,2023,New
+Mercedes-Benz,CLA 250,31995,41512,Moderate,Low,2021,New
+Mercedes-Benz,C-Class,8999,148326,Cheap,Average,2016,Used
+Mercedes-Benz,C-Class,41495,20092,Moderate,Low,2019,New
+Mercedes-Benz,GLA 250,29995,60899,Moderate,Moderate,2014,New
+Mercedes-Benz,GLA 250,27995,39647,Moderate,Low,2025,New
+Mercedes-Benz,C-Class,6590,120103,Cheap,Average,2024,Used
+Mercedes-Benz,GLA 250,10995,111010,Moderate,Average,2014,Used
+Mercedes-Benz,AMG GLC 43,25985,67246,Moderate,Moderate,2015,Used
+Mercedes-Benz,Metris,17900,122078,Moderate,Average,2024,New
+Mercedes-Benz,CLA 250,35499,12327,Moderate,Low,2017,Used
+Mercedes-Benz,M-Class,12497,124112,Moderate,Average,2023,New
+Mercedes-Benz,GLE 350,26650,72360,Moderate,Moderate,2026,New
+Mercedes-Benz,GLB 250,24995,53514,Moderate,Moderate,2019,Used
+Mercedes-Benz,Sprinter 2500,26700,112894,Moderate,Average,2015,Used
+Mercedes-Benz,GLC 300,27799,73214,Moderate,Moderate,2025,Used
+Mercedes-Benz,GLA 250,20995,76858,Moderate,Moderate,2017,Used
+Mercedes-Benz,C-Class,8990,69691,Cheap,Moderate,2020,Used
+Mercedes-Benz,GLC 300,26998,37319,Moderate,Low,2023,New
+Mercedes-Benz,M-Class,18998,63738,Moderate,Moderate,2015,New
+Mercedes-Benz,Sprinter 3500XD,43997,97126,Moderate,Moderate,2017,Used
+Mercedes-Benz,GLA 250,19998,87523,Moderate,Moderate,2016,New
+Mercedes-Benz,GLA-Class,10998,105915,Moderate,Average,2021,New
+Mercedes-Benz,GLE 350,28990,70909,Moderate,Moderate,2023,New
+Mercedes-Benz,GLB 250,22990,53042,Moderate,Moderate,2016,Used
+Mercedes-Benz,AMG GLE 53,66760,35953,Average,Low,2018,Used
+Mercedes-Benz,CLS 450,41459,34706,Moderate,Low,2023,New
+Mercedes-Benz,AMG GLB 35,35995,34374,Moderate,Low,2018,Used
+Mercedes-Benz,280SE,21980,47924,Moderate,Low,2023,New
+Mercedes-Benz,A-Class,22435,43821,Moderate,Low,2014,New
+Mercedes-Benz,GLK-Class,13995,96103,Moderate,Moderate,2013,New
+Mercedes-Benz,Sprinter 2500,40977,44520,Moderate,Low,2013,Used
+Mercedes-Benz,GLE-Class,16485,110045,Moderate,Average,2019,New
+Mercedes-Benz,560SL,39977,34665,Moderate,Low,2026,New
+Mercedes-Benz,GLS 550,28480,82461,Moderate,Moderate,2020,New
+Mercedes-Benz,Sprinter 3500,42700,92036,Moderate,Moderate,2023,New
+Mercedes-Benz,SLK-Class,17900,46675,Moderate,Low,2020,Used
+Mercedes-Benz,SLK-Class,10995,66244,Moderate,Moderate,2014,Used
+Mercedes-Benz,CLA-Class,8999,104577,Cheap,Average,2013,Used
+Mercedes-Benz,GLB 250,34000,13343,Moderate,Low,2026,New
+Mercedes-Benz,GLE 580,43999,53897,Moderate,Moderate,2016,Used
+Mercedes-Benz,GLE 350,33980,56456,Moderate,Moderate,2019,Used
+Mercedes-Benz,AMG E 43,39998,33294,Moderate,Low,2022,Used
+Mercedes-Benz,SLC 300,22998,54235,Moderate,Moderate,2023,Used
+Mercedes-Benz,EQB 300,27980,25250,Moderate,Low,2018,New
+Mercedes-Benz,AMG GLE 53,54995,68072,Average,Moderate,2015,Used
+Mercedes-Benz,Sprinter 2500,38995,45912,Moderate,Low,2023,New
+Mercedes-Benz,AMG E 53,64319,19963,Average,Low,2016,Used
+Mercedes-Benz,Sprinter 2500,88901,3384,Average,Low,2014,Used
+Mercedes-Benz,SLK-Class,12985,60015,Moderate,Moderate,2019,Used
+Mercedes-Benz,GLE 450,36995,80808,Moderate,Moderate,2013,Used
+Mercedes-Benz,GLE 450,41405,43861,Moderate,Low,2015,New
+Mercedes-Benz,Sprinter 2500,34980,153856,Moderate,Average,2019,New
+Mercedes-Benz,Metris,29995,49838,Moderate,Low,2026,Used
+Mercedes-Benz,M-Class,13985,85020,Moderate,Moderate,2018,New
+Mercedes-Benz,M-Class,9980,145942,Cheap,Average,2018,Used
+Mercedes-Benz,Sprinter,44700,4442,Moderate,Low,2013,Used
+Mercedes-Benz,Sprinter 3500XD,94980,66141,Average,Moderate,2015,Used
+Mercedes-Benz,SL-Class,10800,65943,Moderate,Moderate,2016,New
+Mercedes-Benz,GLS 450,52119,39822,Average,Low,2012,Used
+Mercedes-Benz,M-Class,10888,91878,Moderate,Moderate,2012,New
+Mercedes-Benz,GLE 450,27555,96205,Moderate,Moderate,2015,Used
+Mercedes-Benz,AMG GLC 43,19999,102985,Moderate,Average,2013,Used
+Mercedes-Benz,AMG GLE 53,55995,51856,Average,Moderate,2023,Used
+Mercedes-Benz,Sprinter 2500,25980,47057,Moderate,Low,2016,New
+Mercedes-Benz,AMG C 43,27855,64713,Moderate,Moderate,2019,New
+Mercedes-Benz,GLC 300,34998,24273,Moderate,Low,2013,Used
+Mercedes-Benz,E-Class,19998,50871,Moderate,Moderate,2020,New
+Mercedes-Benz,AMG GLE 43,29995,92988,Moderate,Moderate,2014,New
+Mercedes-Benz,GLC 300,18995,63417,Moderate,Moderate,2017,Used
+Mercedes-Benz,GLE 350,20995,61506,Moderate,Moderate,2024,Used
+Mercedes-Benz,Sprinter 2500,29700,80971,Moderate,Moderate,2014,New
+Mercedes-Benz,AMG CLA 45,22869,96116,Moderate,Moderate,2021,Used
+Mercedes-Benz,GLE 350,49950,8822,Moderate,Low,2019,Used
+Mercedes-Benz,GLS 450,35995,71329,Moderate,Moderate,2024,New
+Mercedes-Benz,GL-Class,15985,76880,Moderate,Moderate,2022,New
+Mercedes-Benz,C-Class,19980,93405,Moderate,Moderate,2017,Used
+Mercedes-Benz,C-Class,22980,50556,Moderate,Moderate,2019,New
+Mercedes-Benz,Sprinter 2500,47751,9547,Moderate,Low,2015,Used
+Mercedes-Benz,Sprinter 2500,44997,20282,Moderate,Low,2019,Used
+Mercedes-Benz,GL-Class,15495,76019,Moderate,Moderate,2026,New
+Mercedes-Benz,GLB 250,26489,38006,Moderate,Low,2014,Used
+Mercedes-Benz,GLC 300,23900,41696,Moderate,Low,2018,New
+Mercedes-Benz,GLC 300,17980,102448,Moderate,Average,2022,Used
+Mercedes-Benz,CLS-Class,15480,89197,Moderate,Moderate,2022,New
+Mercedes-Benz,GLE 350,35988,53487,Moderate,Moderate,2025,Used
+Mercedes-Benz,GLA 250,17499,62842,Moderate,Moderate,2015,New
+Mercedes-Benz,GLC 300,19995,59481,Moderate,Moderate,2023,Used
+Mercedes-Benz,C-Class,14634,86479,Moderate,Moderate,2017,Used
+Mercedes-Benz,CLA 250,19980,87862,Moderate,Moderate,2017,New
+Mercedes-Benz,GLE 350,19998,87757,Moderate,Moderate,2025,Used
+Mercedes-Benz,GLA 250,20998,54636,Moderate,Moderate,2025,New
+Mercedes-Benz,EQS 580,46980,55421,Moderate,Moderate,2021,Used
+Mercedes-Benz,Sprinter 3500XD,89700,35309,Average,Low,2013,New
+Mercedes-Benz,GLC 300,19980,48864,Moderate,Low,2016,Used
+Mercedes-Benz,GLE 350,48643,36307,Moderate,Low,2017,New
+Mercedes-Benz,AMG GLE 53,46149,55558,Moderate,Moderate,2014,Used
+Mercedes-Benz,M-Class,10995,46649,Moderate,Low,2013,Used
+Mercedes-Benz,GLC 300,29985,65890,Moderate,Moderate,2023,Used
+Mercedes-Benz,Sprinter 2500,62877,0,Average,Low,2025,New
+Mercedes-Benz,GLE 350,49775,35534,Moderate,Low,2017,Used
+Mercedes-Benz,Sprinter 2500,65809,7,Average,Low,2016,Used
+Mercedes-Benz,AMG GLE 53,97565,3709,Average,Low,2024,New
+Mercedes-Benz,GLC 300,52499,3369,Average,Low,2022,New
+Mercedes-Benz,GLS 450,81999,10651,Average,Low,2016,New
+Mercedes-Benz,GLE 350,66499,3418,Average,Low,2024,Used
+Mercedes-Benz,GLC 300,50977,2119,Average,Low,2019,Used
+Mercedes-Benz,GLE 350,66490,3694,Average,Low,2014,New
+Mercedes-Benz,GLS 450,93640,1025,Average,Low,2025,Used
+Mercedes-Benz,GLC 300,23795,55479,Moderate,Moderate,2016,Used
+Mercedes-Benz,GLC 300,32688,30509,Moderate,Low,2025,New
+Mercedes-Benz,GLC 300,56470,9,Average,Low,2025,New
+Mercedes-Benz,GLE 350,43311,33498,Moderate,Low,2019,New
+Mercedes-Benz,C-Class,47279,4642,Moderate,Low,2023,Used
+Mercedes-Benz,CLA 250,31731,39568,Moderate,Low,2013,Used
+Mercedes-Benz,AMG E 43,39998,33294,Moderate,Low,2022,New
+Mercedes-Benz,GLC 300,49990,3097,Moderate,Low,2016,New
+Mercedes-Benz,Sprinter 2500,52999,16410,Average,Low,2026,Used
+Mercedes-Benz,GLE 450,79495,692,Average,Low,2025,New
+Mercedes-Benz,GLE 350,71277,4380,Average,Low,2016,Used
+Mercedes-Benz,Sprinter 2500,71638,8,Average,Low,2020,Used
+Mercedes-Benz,GLB 250,25108,54154,Moderate,Moderate,2014,Used
+Mercedes-Benz,GLE 350,76140,6,Average,Low,2019,Used
+Mercedes-Benz,GLC 300,63185,7,Average,Low,2024,Used
+Mercedes-Benz,GLC 300,53941,6,Average,Low,2024,Used
+Mercedes-Benz,C-Class,36908,6675,Moderate,Low,2022,Used
+Mercedes-Benz,E-Class,80375,4225,Average,Low,2014,New
+Mercedes-Benz,CLE 300,76170,15,Average,Low,2014,New
+Mercedes-Benz,CLE 300,77780,7,Average,Low,2016,New
+Mercedes-Benz,S-Class,139255,10,above-avg,Low,2018,New
+Mercedes-Benz,Sprinter 3500,61590,18941,Average,Low,2022,New
+Mercedes-Benz,Sprinter 2500,66163,8,Average,Low,2018,Used
+Mercedes-Benz,GLB 250,49820,10,Moderate,Low,2016,New
+Mercedes-Benz,GLE 350,73420,825,Average,Low,2012,Used
+Mercedes-Benz,Sprinter 2500,53237,9,Average,Low,2019,New
+Mercedes-Benz,GLE 450,77211,2924,Average,Low,2022,Used
+Mercedes-Benz,AMG GLE 53,99425,3249,Average,Low,2020,Used
+Mercedes-Benz,GLB 250,50030,5,Average,Low,2023,New
+Mercedes-Benz,GLA-Class,14998,88037,Moderate,Moderate,2014,Used
+Mercedes-Benz,A-Class,27998,17711,Moderate,Low,2020,New
+Mercedes-Benz,GLE 350,50999,20102,Average,Low,2026,Used
+Mercedes-Benz,GLC 300,50777,2240,Average,Low,2013,Used
+Mercedes-Benz,GLB 250,28985,42038,Moderate,Low,2021,New
+Mercedes-Benz,GLC 300,26250,42964,Moderate,Low,2015,New
+Mercedes-Benz,C-Class,56805,13,Average,Low,2020,New
+Mercedes-Benz,AMG GLE 53,109020,5,above-avg,Low,2020,New
+Mercedes-Benz,C-Class,54830,10,Average,Low,2025,New
+Mercedes-Benz,GLB 250,48477,2096,Moderate,Low,2015,Used
+Mercedes-Benz,AMG GLE 53,100695,9,above-avg,Low,2016,New
+Mercedes-Benz,GLE 350,74665,140,Average,Low,2023,Used
+Mercedes-Benz,GLE 450e,76999,1557,Average,Low,2021,Used
+Mercedes-Benz,GLE 350,75350,6,Average,Low,2024,Used
+Mercedes-Benz,AMG GLC 43,79665,10,Average,Low,2025,New
+Mercedes-Benz,GLS 450,39999,56271,Moderate,Moderate,2015,New
+Mercedes-Benz,C-Class,54140,11,Average,Low,2023,Used
+Mercedes-Benz,C-Class,62470,8,Average,Low,2016,New
+Mercedes-Benz,AMG GLC 43,78850,9,Average,Low,2025,Used
+Mercedes-Benz,GLC 350e,56999,3672,Average,Low,2019,Used
+Mercedes-Benz,GLA 250,53805,10,Average,Low,2020,Used
+Mercedes-Benz,Sprinter 2500,60006,1459,Average,Low,2017,Used
+Mercedes-Benz,EQB 300,31999,16310,Moderate,Low,2014,New
+Mercedes-Benz,E-Class,83310,8,Average,Low,2020,New
+Mercedes-Benz,S-Class,63995,57972,Average,Moderate,2015,New
+Mercedes-Benz,GLC 300,34998,24273,Moderate,Low,2025,New
+Mercedes-Benz,GLE 350,80595,12,Average,Low,2015,New
+Mercedes-Benz,GLE 350,74230,9,Average,Low,2017,Used
+Mercedes-Benz,AMG GLE 53,91522,2294,Average,Low,2025,Used
+Mercedes-Benz,GLC 300,60335,12,Average,Low,2026,Used
+Mercedes-Benz,GLS 450,94030,0,Average,Low,2012,Used
+Mercedes-Benz,C-Class,53477,2526,Average,Low,2024,Used
+Mercedes-Benz,GLC 300,60155,9,Average,Low,2016,New
+Mercedes-Benz,C-Class,38895,11659,Moderate,Low,2018,Used
+Mercedes-Benz,GLE 350,76115,8,Average,Low,2016,New
+Mercedes-Benz,C-Class,38995,11182,Moderate,Low,2012,Used
+Mercedes-Benz,AMG GLE 53,63999,10333,Average,Low,2015,New
+Mercedes-Benz,GLA 250,50230,8,Average,Low,2025,Used
+Mercedes-Benz,GLS 450,54815,43846,Average,Low,2020,Used
+Mercedes-Benz,GLC 300,52990,3796,Average,Low,2021,Used
+Mercedes-Benz,GLC 300,34699,34339,Moderate,Low,2018,New
+Mercedes-Benz,C-Class,42999,5992,Moderate,Low,2019,Used
+Mercedes-Benz,CLE 450,62999,9322,Average,Low,2015,Used
+Mercedes-Benz,GLB 250,45998,877,Moderate,Low,2025,Used
+Mercedes-Benz,GLS 450,74285,15127,Average,Low,2015,New
+Mercedes-Benz,GLE 350,65490,2915,Average,Low,2017,New
+Mercedes-Benz,GLC 300,50411,1889,Average,Low,2020,New
+Mercedes-Benz,C-Class,32499,39582,Moderate,Low,2024,New
+Mercedes-Benz,E-Class,19998,50871,Moderate,Moderate,2022,New
+Mercedes-Benz,GLB 250,30998,27840,Moderate,Low,2025,New
+Mercedes-Benz,AMG CLE 53,89455,11,Average,Low,2018,Used
+Mercedes-Benz,AMG GLC 43,72760,1485,Average,Low,2024,Used
+Mercedes-Benz,GLS 450,93939,1779,Average,Low,2018,New
+Mercedes-Benz,AMG GLC 43,56699,13311,Average,Low,2015,New
+Mercedes-Benz,GLE 450,75830,1062,Average,Low,2016,New
+Mercedes-Benz,C-Class,40490,7395,Moderate,Low,2020,Used
+Mercedes-Benz,GLB 250,44199,6764,Moderate,Low,2026,Used
+Mercedes-Benz,GLB 250,33389,22497,Moderate,Low,2023,New
+Mercedes-Benz,C-Class,56870,10,Average,Low,2023,Used
+Mercedes-Benz,GLE 350,61977,4389,Average,Low,2024,New
+Mercedes-Benz,GLE 350,64339,3934,Average,Low,2022,New
+Mercedes-Benz,GLE 450,74999,7344,Average,Low,2021,New
+Mercedes-Benz,GLC 300,54585,1398,Average,Low,2021,Used
+Mercedes-Benz,CLE 300,47935,10055,Moderate,Low,2025,New
+Mercedes-Benz,C-Class,33888,23957,Moderate,Low,2022,Used
+Mercedes-Benz,GLS 450,89990,4220,Average,Low,2024,Used
+Mercedes-Benz,GLC 300,37295,33525,Moderate,Low,2021,Used
+Mercedes-Benz,GLA 250,45990,140,Moderate,Low,2022,Used
+Mercedes-Benz,GLS 450,98135,7,Average,Low,2020,Used
+Mercedes-Benz,CLE 300,56919,2712,Average,Low,2026,Used
+Mercedes-Benz,GLC 350e,69135,2805,Average,Low,2019,New
+Mercedes-Benz,GLC 300,24444,32519,Moderate,Low,2025,Used
+Mercedes-Benz,AMG GT,58998,36059,Average,Low,2018,Used
+Mercedes-Benz,GLE 350,43998,38083,Moderate,Low,2016,New
+Mercedes-Benz,CLA 250,43477,1650,Moderate,Low,2023,New
+Mercedes-Benz,CLA 250,30777,9297,Moderate,Low,2024,New
+Mercedes-Benz,GLS 450,98060,5,Average,Low,2024,New
+Mercedes-Benz,GLC 300,37595,27998,Moderate,Low,2018,Used
+Mercedes-Benz,GLC 300,14222,82472,Moderate,Moderate,2025,Used
+Mercedes-Benz,GLB 250,45265,25004,Moderate,Low,2016,New
+Mercedes-Benz,GLA 250,44699,3209,Moderate,Low,2021,New
+Mercedes-Benz,GLA 250,49190,1600,Moderate,Low,2020,New
+Mercedes-Benz,GLC 300,59685,13,Average,Low,2016,Used
+Mercedes-Benz,GLE 450,84400,24,Average,Low,2016,New
+Mercedes-Benz,CLA 250,40799,2322,Moderate,Low,2013,Used
+Mercedes-Benz,CLA 250,55435,3557,Average,Low,2016,New
+Mercedes-Benz,GLE 450,73950,8,Average,Low,2014,Used
+Mercedes-Benz,GLE 450,83765,7,Average,Low,2021,New
+Mercedes-Benz,AMG GLC 43,73790,10,Average,Low,2024,Used
+Mercedes-Benz,GLC 300,58305,10,Average,Low,2019,New
+Mercedes-Benz,AMG EQE,61999,5235,Average,Low,2022,Used
+Mercedes-Benz,GLE 450,89400,9,Average,Low,2017,Used
+Mercedes-Benz,CLA 250,49415,0,Moderate,Low,2025,Used
+Mercedes-Benz,GLC 300,31995,53510,Moderate,Moderate,2016,New
+Mercedes-Benz,GLE 450,94120,8,Average,Low,2024,New
+Mercedes-Benz,EQB 350,33504,9735,Moderate,Low,2020,New
+Mercedes-Benz,AMG GLE 63,69990,38858,Average,Low,2013,New
+Mercedes-Benz,GLA 250,20998,54636,Moderate,Moderate,2021,Used
+Mercedes-Benz,Sprinter 2500,70164,0,Average,Low,2013,New
+Mercedes-Benz,Sprinter 2500,65887,5,Average,Low,2021,New
+Mercedes-Benz,CLA-Class,13888,81891,Moderate,Moderate,2022,Used
+Mercedes-Benz,GLB 250,51835,7,Average,Low,2026,New
+Mercedes-Benz,GLB 250,53395,10,Average,Low,2018,Used
+Mercedes-Benz,Sprinter 2500,59991,54,Average,Low,2023,New
+Mercedes-Benz,SLK-Class,20588,43837,Moderate,Low,2013,Used
+Mercedes-Benz,GLE 350,62399,2360,Average,Low,2024,New
+Mercedes-Benz,GLE 350,68483,4722,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,48483,3342,Moderate,Low,2013,Used
+Mercedes-Benz,C-Class,49526,6,Moderate,Low,2018,Used
+Mercedes-Benz,GLC 300,23998,67017,Moderate,Moderate,2018,Used
+Mercedes-Benz,GLB 250,50491,5136,Average,Low,2024,New
+Mercedes-Benz,C-Class,57470,10,Average,Low,2012,Used
+Mercedes-Benz,AMG GLC 43,82910,15,Average,Low,2018,New
+Mercedes-Benz,GLB 250,53865,0,Average,Low,2023,New
+Mercedes-Benz,GLE 350,66811,6,Average,Low,2017,Used
+Mercedes-Benz,GLE 350,79320,10,Average,Low,2020,Used
+Mercedes-Benz,Sprinter 2500,63183,7,Average,Low,2014,Used
+Mercedes-Benz,Sprinter,16999,155392,Moderate,Average,2022,New
+Mercedes-Benz,AMG GLC 43,81425,7,Average,Low,2026,Used
+Mercedes-Benz,GLS 450,107920,10,above-avg,Low,2025,Used
+Mercedes-Benz,GLA-Class,17998,50955,Moderate,Moderate,2023,Used
+Mercedes-Benz,GLA 250,20998,54636,Moderate,Moderate,2016,Used
+Mercedes-Benz,GLA 250,49635,10,Moderate,Low,2018,New
+Mercedes-Benz,GLE 350,66991,8740,Average,Low,2017,New
+Mercedes-Benz,GLS 450,98830,8,Average,Low,2017,New
+Mercedes-Benz,EQE 350,46908,5235,Moderate,Low,2016,New
+Mercedes-Benz,GLE 350,58208,5864,Average,Low,2024,Used
+Mercedes-Benz,CLA 250,56985,8,Average,Low,2013,New
+Mercedes-Benz,C-Class,52526,11,Average,Low,2022,New
+Mercedes-Benz,C-Class,57240,8,Average,Low,2020,New
+Mercedes-Benz,GLC 300,44998,5266,Moderate,Low,2021,Used
+Mercedes-Benz,AMG GLC 43,79880,7,Average,Low,2025,Used
+Mercedes-Benz,GLA 250,46285,17,Moderate,Low,2026,Used
+Mercedes-Benz,C-Class,61690,0,Average,Low,2014,Used
+Mercedes-Benz,AMG GLB 35,68435,10,Average,Low,2013,Used
+Mercedes-Benz,GLA 250,43522,2422,Moderate,Low,2012,New
+Mercedes-Benz,Sprinter 2500,45991,55528,Moderate,Moderate,2015,Used
+Mercedes-Benz,C-Class,9495,89113,Cheap,Moderate,2019,Used
+Mercedes-Benz,GLE 450,61999,24230,Average,Low,2023,New
+Mercedes-Benz,GLB 250,41893,5523,Moderate,Low,2014,Used
+Mercedes-Benz,GLE 350,38998,27992,Moderate,Low,2013,Used
+Mercedes-Benz,GLS 450,79906,2800,Average,Low,2019,New
+Mercedes-Benz,CLA 250,39991,8060,Moderate,Low,2014,New
+Mercedes-Benz,GLE 350,74965,0,Average,Low,2025,New
+Mercedes-Benz,GLB 250,30998,27840,Moderate,Low,2020,Used
+Mercedes-Benz,A-Class,27998,17731,Moderate,Low,2021,Used
+Mercedes-Benz,GLC 300,31209,25969,Moderate,Low,2012,Used
+Mercedes-Benz,GLC 300,65930,10,Average,Low,2025,New
+Mercedes-Benz,GLB 250,39803,12422,Moderate,Low,2017,New
+Mercedes-Benz,GLB 250,53790,14,Average,Low,2016,Used
+Mercedes-Benz,AMG GLE 53,79504,3178,Average,Low,2021,New
+Mercedes-Benz,Sprinter 3500XD,176500,2968,dear,Low,2015,New
+Mercedes-Benz,SL-Class,29777,28000,Moderate,Low,2013,New
+Mercedes-Benz,C-Class,16925,62176,Moderate,Moderate,2014,Used
+Mercedes-Benz,GLS 450,106900,7,above-avg,Low,2025,New
+Mercedes-Benz,M-Class,5700,133181,Cheap,Average,2024,New
+Mercedes-Benz,GLE 450,81695,4,Average,Low,2015,Used
+Mercedes-Benz,GLS 450,40980,53863,Moderate,Moderate,2025,Used
+Mercedes-Benz,GLC 300,14995,69532,Moderate,Moderate,2025,Used
+Mercedes-Benz,Sprinter 2500,31383,149496,Moderate,Average,2012,New
+Mercedes-Benz,C-Class,31608,44147,Moderate,Low,2019,Used
+Mercedes-Benz,GLE 350,30980,66391,Moderate,Moderate,2025,New
+Mercedes-Benz,C-Class,29750,44598,Moderate,Low,2013,Used
+Mercedes-Benz,SL-Class,27995,35146,Moderate,Low,2020,New
+Mercedes-Benz,SL-Class,15988,52125,Moderate,Moderate,2013,Used
+Mercedes-Benz,GLE 350,74155,7,Average,Low,2017,New
+Mercedes-Benz,GLE 450,81695,7,Average,Low,2014,Used
+Mercedes-Benz,SL-Class,14800,81883,Moderate,Moderate,2021,Used
+Mercedes-Benz,EQE 350+,43998,16119,Moderate,Low,2019,New
+Mercedes-Benz,C-Class,35998,26474,Moderate,Low,2019,Used
+Mercedes-Benz,C-Class,14547,84119,Moderate,Moderate,2017,New
+Mercedes-Benz,GLS 450,58499,33393,Average,Low,2022,New
+Mercedes-Benz,Sprinter 2500,24995,85662,Moderate,Moderate,2022,New
+Mercedes-Benz,CLE 450,55808,4788,Average,Low,2025,Used
+Mercedes-Benz,C-Class,14855,71591,Moderate,Moderate,2022,Used
+Mercedes-Benz,GLE 350,25888,30144,Moderate,Low,2025,Used
+Mercedes-Benz,C-Class,33491,36266,Moderate,Low,2021,Used
+Mercedes-Benz,GLB 250,34549,13925,Moderate,Low,2024,New
+Mercedes-Benz,C-Class,14788,89629,Moderate,Moderate,2023,New
+Mercedes-Benz,C-Class,11995,92583,Moderate,Moderate,2021,Used
+Mercedes-Benz,C-Class,10750,126177,Moderate,Average,2021,New
+Mercedes-Benz,GLE 350,68990,7577,Average,Low,2013,New
+Mercedes-Benz,Sprinter 3500XD,179800,5766,dear,Low,2019,Used
+Mercedes-Benz,GLS 450,80893,4063,Average,Low,2019,New
+Mercedes-Benz,AMG GLC 43,70980,57,Average,Low,2012,New
+Mercedes-Benz,GLC 300,60835,5,Average,Low,2020,Used
+Mercedes-Benz,GLE 450,75970,7,Average,Low,2024,Used
+Mercedes-Benz,GLE 450,81000,0,Average,Low,2022,Used
+Mercedes-Benz,GLA 250,43991,6130,Moderate,Low,2025,New
+Mercedes-Benz,GLE 450,75583,1915,Average,Low,2016,Used
+Mercedes-Benz,CLA 250,14995,63633,Moderate,Moderate,2023,Used
+Mercedes-Benz,C-Class,24995,40201,Moderate,Low,2021,Used
+Mercedes-Benz,C-Class,35998,26474,Moderate,Low,2015,New
+Mercedes-Benz,GLA 250,18998,55035,Moderate,Moderate,2014,New
+Mercedes-Benz,GLA 250,38791,12862,Moderate,Low,2025,Used
+Mercedes-Benz,GLC 300,54990,17001,Average,Low,2023,New
+Mercedes-Benz,C-Class,17998,56926,Moderate,Moderate,2018,Used
+Mercedes-Benz,C-Class,6985,125033,Cheap,Average,2013,New
+Mercedes-Benz,GLC 300,38439,32408,Moderate,Low,2026,New
+Mercedes-Benz,GLC 350e,51300,4928,Average,Low,2021,Used
+Mercedes-Benz,GLC 300,37549,26080,Moderate,Low,2023,New
+Mercedes-Benz,GLC 300,14888,93206,Moderate,Moderate,2024,Used
+Mercedes-Benz,GLA 250,41983,2134,Moderate,Low,2017,Used
+Mercedes-Benz,GLC 300,24995,114462,Moderate,Average,2017,New
+Mercedes-Benz,GLC 300,30995,35686,Moderate,Low,2024,Used
+Mercedes-Benz,AMG GLE 53,105420,10,above-avg,Low,2013,New
+Mercedes-Benz,C-Class,12495,132672,Moderate,Average,2020,Used
+Mercedes-Benz,GLA 250,39399,6852,Moderate,Low,2013,New
+Mercedes-Benz,E-Class,71615,10,Average,Low,2019,New
+Mercedes-Benz,C-Class,30990,36541,Moderate,Low,2016,New
+Mercedes-Benz,GLC 300,51999,3487,Average,Low,2012,Used
+Mercedes-Benz,GLC 300,63990,9,Average,Low,2014,Used
+Mercedes-Benz,GLC 300,62840,0,Average,Low,2019,New
+Mercedes-Benz,GLE 450,79100,7,Average,Low,2024,New
+Mercedes-Benz,GLA 250,29305,43205,Moderate,Low,2017,Used
+Mercedes-Benz,GLE 350,19995,67543,Moderate,Moderate,2020,New
+Mercedes-Benz,A-Class,27998,17731,Moderate,Low,2016,Used
+Mercedes-Benz,E-Class,27998,20934,Moderate,Low,2021,Used
+Mercedes-Benz,Sprinter 2500,33990,91959,Moderate,Moderate,2022,Used
+Mercedes-Benz,E-Class,77310,6,Average,Low,2021,Used
+Mercedes-Benz,GLE 350,17900,76081,Moderate,Moderate,2013,New
+Mercedes-Benz,AMG GLE 53,84491,3736,Average,Low,2021,Used
+Mercedes-Benz,C-Class,21450,57650,Moderate,Moderate,2017,New
+Mercedes-Benz,GLA 250,14984,77269,Moderate,Moderate,2017,New
+Mercedes-Benz,AMG CLE 53,102350,15,above-avg,Low,2022,Used
+Mercedes-Benz,AMG GT 63,93998,44337,Average,Low,2021,Used
+Mercedes-Benz,E-Class,69888,4849,Average,Low,2018,New
+Mercedes-Benz,C-Class,38611,15045,Moderate,Low,2012,New
+Mercedes-Benz,GLS 450,41211,33292,Moderate,Low,2024,New
+Mercedes-Benz,C-Class,5995,84420,Cheap,Moderate,2018,New
+Mercedes-Benz,GLC 300,21997,74970,Moderate,Moderate,2022,Used
+Mercedes-Benz,GLE 350,18998,72768,Moderate,Moderate,2015,Used
+Mercedes-Benz,AMG C 43,25495,97351,Moderate,Moderate,2023,New
+Mercedes-Benz,S-Class,81999,37459,Average,Low,2015,New
+Mercedes-Benz,AMG S 63 E,164999,3070,dear,Low,2020,Used
+Mercedes-Benz,AMG GLE 53,67999,25355,Average,Low,2013,New
+Mercedes-Benz,GLC 300,46795,9081,Moderate,Low,2017,New
+Mercedes-Benz,AMG C 43,20695,98509,Moderate,Moderate,2015,Used
+Mercedes-Benz,GLK-Class,17491,57955,Moderate,Moderate,2025,New
+Mercedes-Benz,CLS 450,34450,32901,Moderate,Low,2024,New
+Mercedes-Benz,CLA 250,34998,27384,Moderate,Low,2017,Used
+Mercedes-Benz,G-Class,115990,22592,above-avg,Low,2020,New
+Mercedes-Benz,E-Class,13990,66419,Moderate,Moderate,2016,Used
+Mercedes-Benz,CLA 250,37387,6497,Moderate,Low,2018,Used
+Mercedes-Benz,AMG GLS 63,26900,119005,Moderate,Average,2018,Used
+Mercedes-Benz,E-Class,66990,2731,Average,Low,2017,Used
+Mercedes-Benz,GLA 250,20411,15698,Moderate,Low,2015,New
+Mercedes-Benz,GLE 350,18998,81926,Moderate,Moderate,2016,New
+Mercedes-Benz,GLE 350,61991,2502,Average,Low,2022,New
+Mercedes-Benz,GLA 250,12900,90351,Moderate,Moderate,2026,Used
+Mercedes-Benz,GLE 580,77998,986,Average,Low,2016,New
+Mercedes-Benz,E-Class,69900,10595,Average,Low,2019,New
+Mercedes-Benz,E-Class,47911,9692,Moderate,Low,2026,Used
+Mercedes-Benz,E-Class,42249,31232,Moderate,Low,2021,New
+Mercedes-Benz,CLA 250,45990,3790,Moderate,Low,2017,Used
+Mercedes-Benz,SL 550,43999,44029,Moderate,Low,2012,Used
+Mercedes-Benz,AMG G 63,227429,8347,expensive,Low,2014,Used
+Mercedes-Benz,GLC 300,24499,36144,Moderate,Low,2018,Used
+Mercedes-Benz,AMG G 63,128979,35016,above-avg,Low,2013,New
+Mercedes-Benz,AMG A 35,25999,55799,Moderate,Moderate,2019,Used
+Mercedes-Benz,GLC 300,17900,87052,Moderate,Moderate,2012,New
+Mercedes-Benz,AMG GLS 63,30222,86802,Moderate,Moderate,2015,Used
+Mercedes-Benz,AMG GLA 45,39990,38427,Moderate,Low,2018,New
+Mercedes-Benz,C-Class,36499,18613,Moderate,Low,2023,Used
+Mercedes-Benz,GLC 300,26998,56770,Moderate,Moderate,2017,New
+Mercedes-Benz,GLA 250,18998,55035,Moderate,Moderate,2015,New
+Mercedes-Benz,GLC 300,19989,66586,Moderate,Moderate,2018,New
+Mercedes-Benz,AMG GLE 53,60000,41189,Average,Low,2017,New
+Mercedes-Benz,GLC 300,39300,15243,Moderate,Low,2017,New
+Mercedes-Benz,S-Class,79990,24270,Average,Low,2018,New
+Mercedes-Benz,GLE 350,50111,13690,Average,Low,2014,Used
+Mercedes-Benz,GLE 450,49991,33752,Moderate,Low,2018,New
+Mercedes-Benz,GLA 250,15990,61935,Moderate,Moderate,2025,New
+Mercedes-Benz,GLA 250,46477,1909,Moderate,Low,2016,Used
+Mercedes-Benz,GLC 300,22432,53357,Moderate,Moderate,2023,New
+Mercedes-Benz,AMG G 63,189900,16662,dear,Low,2014,Used
+Mercedes-Benz,AMG S 63 E,207080,10,expensive,Low,2019,Used
+Mercedes-Benz,GLE 350,44599,39632,Moderate,Low,2023,Used
+Mercedes-Benz,GLE 450,76977,4006,Average,Low,2019,New
+Mercedes-Benz,GLA 250,17991,52354,Moderate,Moderate,2012,New
+Mercedes-Benz,AMG GLE,26495,84650,Moderate,Moderate,2024,New
+Mercedes-Benz,GLC 300,24777,62705,Moderate,Moderate,2025,Used
+Mercedes-Benz,E-Class,32999,28226,Moderate,Low,2017,New
+Mercedes-Benz,C-Class,37405,22629,Moderate,Low,2016,New
+Mercedes-Benz,GLC 300,27111,16548,Moderate,Low,2015,New
+Mercedes-Benz,AMG GLE 53,60509,19736,Average,Low,2016,Used
+Mercedes-Benz,S-Class,8995,145606,Cheap,Average,2024,New
+Mercedes-Benz,G-Class,56554,73385,Average,Moderate,2019,Used
+Mercedes-Benz,AMG GLC 63,49998,49447,Moderate,Low,2019,New
+Mercedes-Benz,CLS 450,44998,4714,Moderate,Low,2013,Used
+Mercedes-Benz,EQE 350,43499,11700,Moderate,Low,2025,New
+Mercedes-Benz,GLB 250,44491,3910,Moderate,Low,2020,New
+Mercedes-Benz,CLA-Class,11600,64813,Moderate,Moderate,2014,Used
+Mercedes-Benz,AMG CLA 45,27995,60259,Moderate,Moderate,2025,Used
+Mercedes-Benz,AMG EQS,87777,6679,Average,Low,2013,Used
+Mercedes-Benz,C-Class,10500,58482,Moderate,Moderate,2021,Used
+Mercedes-Benz,AMG GLA 35,42099,15072,Moderate,Low,2015,New
+Mercedes-Benz,EQS 450+,33979,40539,Moderate,Low,2022,Used
+Mercedes-Benz,AMG SL 55,84999,13907,Average,Low,2023,Used
+Mercedes-Benz,EQE 350,33111,16789,Moderate,Low,2016,Used
+Mercedes-Benz,AMG GLS 63,109999,6971,above-avg,Low,2012,Used
+Mercedes-Benz,GLC 300,48990,2270,Moderate,Low,2022,New
+Mercedes-Benz,E-Class,37900,28131,Moderate,Low,2014,New
+Mercedes-Benz,AMG GLC 43,33590,57993,Moderate,Moderate,2019,New
+Mercedes-Benz,GLE 450,74211,5626,Average,Low,2022,New
+Mercedes-Benz,AMG GLE 53,63990,19758,Average,Low,2021,Used
+Mercedes-Benz,E-Class,61495,4744,Average,Low,2021,Used
+Mercedes-Benz,GLE 450,31627,65283,Moderate,Moderate,2019,Used
+Mercedes-Benz,EQE 350,61498,816,Average,Low,2019,New
+Mercedes-Benz,AMG GLE 53,69999,7061,Average,Low,2019,New
+Mercedes-Benz,GLE 450 Plug-In Hybrid,47998,19407,Moderate,Low,2013,New
+Mercedes-Benz,Sprinter 2500,47995,2481,Moderate,Low,2020,Used
+Mercedes-Benz,GLE 350,32998,60806,Moderate,Moderate,2019,Used
+Mercedes-Benz,GLS 580,48998,59945,Moderate,Moderate,2022,New
+Mercedes-Benz,GLA 250,21998,53909,Moderate,Moderate,2017,New
+Mercedes-Benz,Sprinter,49500,50391,Moderate,Moderate,2021,Used
+Mercedes-Benz,AMG CLE 53,79999,2626,Average,Low,2021,New
+Mercedes-Benz,GLC 300,29995,57067,Moderate,Moderate,2019,Used
+Mercedes-Benz,EQS 580,65990,20943,Average,Low,2022,New
+Mercedes-Benz,C-Class,34906,11119,Moderate,Low,2020,New
+Mercedes-Benz,GLC 300,28990,54136,Moderate,Moderate,2018,Used
+Mercedes-Benz,GLC 300,29900,34235,Moderate,Low,2024,New
+Mercedes-Benz,GLE 450,84530,3435,Average,Low,2017,New
+Mercedes-Benz,Sprinter 2500,41999,26430,Moderate,Low,2021,New
+Mercedes-Benz,GLB 250,49595,2945,Moderate,Low,2018,New
+Mercedes-Benz,Sprinter 2500,18995,114690,Moderate,Average,2013,Used
+Mercedes-Benz,Sprinter 2500,41376,5132,Moderate,Low,2014,Used
+Mercedes-Benz,C-Class,32977,32425,Moderate,Low,2015,Used
+Mercedes-Benz,GLE 350,52279,11357,Average,Low,2017,Used
+Mercedes-Benz,GLE 350,50997,5770,Average,Low,2024,Used
+Mercedes-Benz,GLE 450e,64999,15559,Average,Low,2016,New
+Mercedes-Benz,AMG GLC 43,78850,2327,Average,Low,2016,New
+Mercedes-Benz,AMG GLC 43,70595,226,Average,Low,2024,New
+Mercedes-Benz,C-Class,61150,1181,Average,Low,2014,Used
+Mercedes-Benz,AMG S 63 E,156791,2360,dear,Low,2021,New
+Mercedes-Benz,C-Class,62070,90,Average,Low,2016,New
+Mercedes-Benz,B-Class,8498,59428,Cheap,Moderate,2025,New
+Mercedes-Benz,E-Class,35998,26034,Moderate,Low,2013,New
+Mercedes-Benz,C-Class,15995,70178,Moderate,Moderate,2022,Used
+Mercedes-Benz,GLE 450,83715,3875,Average,Low,2018,Used
+Mercedes-Benz,GLE 350,29995,57097,Moderate,Moderate,2022,New
+Mercedes-Benz,GLS 450,27995,60521,Moderate,Moderate,2016,New
+Mercedes-Benz,GLE 450e,68909,6184,Average,Low,2015,Used
+Mercedes-Benz,AMG GLC 43,81945,8,Average,Low,2020,New
+Mercedes-Benz,GLE 350,55111,14580,Average,Low,2024,Used
+Mercedes-Benz,Sprinter 2500,79500,54921,Average,Moderate,2024,New
+Mercedes-Benz,GLE 350,84125,1287,Average,Low,2013,Used
+Mercedes-Benz,GLE 450,71991,11435,Average,Low,2020,New
+Mercedes-Benz,GLB 250,53265,4623,Average,Low,2018,New
+Mercedes-Benz,GLB 250,53660,864,Average,Low,2021,New
+Mercedes-Benz,AMG GLS 63,97000,27829,Average,Low,2022,Used
+Mercedes-Benz,AMG GLE 53,101355,2067,above-avg,Low,2024,Used
+Mercedes-Benz,GLE 450,71893,1720,Average,Low,2016,Used
+Mercedes-Benz,GLB 250,30923,32688,Moderate,Low,2012,New
+Mercedes-Benz,AMG GLE 53,97615,6,Average,Low,2016,New
+Mercedes-Benz,S-Class,121490,10,above-avg,Low,2015,New
+Mercedes-Benz,AMG GLE 43,32788,39766,Moderate,Low,2019,New
+Mercedes-Benz,C-Class,16778,66794,Moderate,Moderate,2020,Used
+Mercedes-Benz,GLC 300,54905,10,Average,Low,2020,New
+Mercedes-Benz,AMG GLC 43,24980,77269,Moderate,Moderate,2016,New
+Mercedes-Benz,E-Class,35998,26034,Moderate,Low,2014,New
+Mercedes-Benz,GLC 300,26998,56770,Moderate,Moderate,2020,Used
+Mercedes-Benz,C-Class,61570,10,Average,Low,2015,New
+Mercedes-Benz,GLC 300,54735,10,Average,Low,2020,Used
+Mercedes-Benz,C-Class,57470,10,Average,Low,2022,New
+Mercedes-Benz,GLC 300,54905,10,Average,Low,2018,New
+Mercedes-Benz,GLC 300,54905,10,Average,Low,2024,Used
+Mercedes-Benz,GLC 300,54905,10,Average,Low,2013,Used
+Mercedes-Benz,GLC 300,54870,13,Average,Low,2019,New
+Mercedes-Benz,CLE 300,66720,306,Average,Low,2015,New
+Mercedes-Benz,GLC 300,20238,107938,Moderate,Average,2018,Used
+Mercedes-Benz,GLE 350,79570,10,Average,Low,2018,Used
+Mercedes-Benz,GLE 350,76335,10,Average,Low,2012,Used
+Mercedes-Benz,GLE 450 Plug-In Hybrid,47989,31283,Moderate,Low,2017,New
+Mercedes-Benz,C-Class,15800,80837,Moderate,Moderate,2025,Used
+Mercedes-Benz,EQE 350,37512,41967,Moderate,Low,2014,Used
+Mercedes-Benz,GLC 350e,68890,10,Average,Low,2024,New
+Mercedes-Benz,GLC 300,42995,19082,Moderate,Low,2021,New
+Mercedes-Benz,GLE 450,85115,10,Average,Low,2013,Used
+Mercedes-Benz,GLC 300,38998,20889,Moderate,Low,2024,Used
+Mercedes-Benz,E-Class,22000,38291,Moderate,Low,2023,New
+Mercedes-Benz,C-Class,56935,1273,Average,Low,2015,New
+Mercedes-Benz,GLC 300,63220,0,Average,Low,2019,Used
+Mercedes-Benz,GLC 300,60220,0,Average,Low,2022,New
+Mercedes-Benz,C-Class,38998,8648,Moderate,Low,2021,New
+Mercedes-Benz,GLK-Class,15998,88720,Moderate,Moderate,2014,New
+Mercedes-Benz,GLC 300,58870,0,Average,Low,2012,New
+Mercedes-Benz,C-Class,60225,24,Average,Low,2018,Used
+Mercedes-Benz,GLS 450,101650,2413,above-avg,Low,2023,New
+Mercedes-Benz,E-Class,74465,270,Average,Low,2025,Used
+Mercedes-Benz,AMG GLC 43,83550,1880,Average,Low,2020,New
+Mercedes-Benz,Sprinter 2500,64999,11074,Average,Low,2020,Used
+Mercedes-Benz,GLE 350,73215,2140,Average,Low,2018,Used
+Mercedes-Benz,GLE 350,77385,2303,Average,Low,2015,Used
+Mercedes-Benz,AMG CLA 45,70505,442,Average,Low,2013,Used
+Mercedes-Benz,GLE 350,74180,0,Average,Low,2020,Used
+Mercedes-Benz,GLE 350,74830,0,Average,Low,2024,Used
+Mercedes-Benz,GLE 350,74180,0,Average,Low,2014,New
+Mercedes-Benz,C-Class,54983,2986,Average,Low,2013,New
+Mercedes-Benz,GLE 350,73755,13,Average,Low,2021,Used
+Mercedes-Benz,GLC 300,51983,2930,Average,Low,2021,Used
+Mercedes-Benz,C-Class,12995,97491,Moderate,Moderate,2016,New
+Mercedes-Benz,GLE 450,85150,1773,Average,Low,2023,Used
+Mercedes-Benz,GLE 350,73580,1363,Average,Low,2013,Used
+Mercedes-Benz,E-Class,5999,97964,Cheap,Moderate,2017,Used
+Mercedes-Benz,GLC 300,63955,2067,Average,Low,2020,New
+Mercedes-Benz,GLE 350,75000,10,Average,Low,2016,Used
+Mercedes-Benz,GLS 450,99195,0,Average,Low,2014,New
+Mercedes-Benz,GLK-Class,15998,88720,Moderate,Moderate,2019,New
+Mercedes-Benz,AMG GLE 63,69500,41786,Average,Low,2017,New
+Mercedes-Benz,GLS 450,99845,0,Average,Low,2019,New
+Mercedes-Benz,GLC 300,58220,9,Average,Low,2024,Used
+Mercedes-Benz,GLS 450,102450,0,above-avg,Low,2024,Used
+Mercedes-Benz,GLE 350,76535,892,Average,Low,2016,New
+Mercedes-Benz,CLE 300,76670,0,Average,Low,2018,Used
+Mercedes-Benz,GLE 450,84915,0,Average,Low,2020,New
+Mercedes-Benz,GLE 450,84480,0,Average,Low,2020,Used
+Mercedes-Benz,GLE 450,87195,3380,Average,Low,2012,New
+Mercedes-Benz,GLS 450,102270,9,above-avg,Low,2016,New
+Mercedes-Benz,AMG GLE 53,97920,0,Average,Low,2014,New
+Mercedes-Benz,GLB 250,55230,1499,Average,Low,2021,New
+Mercedes-Benz,GLE 580,94755,462,Average,Low,2024,New
+Mercedes-Benz,AMG GLE 53,97220,0,Average,Low,2020,Used
+Mercedes-Benz,GLB 250,52345,0,Average,Low,2019,Used
+Mercedes-Benz,GLE 350,74700,6,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,59475,1685,Average,Low,2017,Used
+Mercedes-Benz,GLE 350,75135,317,Average,Low,2022,New
+Mercedes-Benz,GLB 250,53295,354,Average,Low,2013,Used
+Mercedes-Benz,C-Class,54040,93,Average,Low,2016,Used
+Mercedes-Benz,GLC 300,61035,138,Average,Low,2023,New
+Mercedes-Benz,C-Class,54490,1071,Average,Low,2022,Used
+Mercedes-Benz,GLB 250,53525,17,Average,Low,2026,New
+Mercedes-Benz,GLB 250,35998,26950,Moderate,Low,2022,New
+Mercedes-Benz,CLA 250,28998,51694,Moderate,Moderate,2017,Used
+Mercedes-Benz,C-Class,61090,902,Average,Low,2024,New
+Mercedes-Benz,CLA 250,31995,24129,Moderate,Low,2021,New
+Mercedes-Benz,C-Class,60200,1136,Average,Low,2020,New
+Mercedes-Benz,C-Class,53685,269,Average,Low,2023,New
+Mercedes-Benz,GLE 450,89255,1510,Average,Low,2021,New
+Mercedes-Benz,GLS 450,86260,5623,Average,Low,2021,New
+Mercedes-Benz,GLE 350,75465,1158,Average,Low,2023,New
+Mercedes-Benz,GLC 300,68010,374,Average,Low,2018,Used
+Mercedes-Benz,GLC 300,66325,2530,Average,Low,2014,New
+Mercedes-Benz,CLA 250,30555,12259,Moderate,Low,2023,Used
+Mercedes-Benz,GLC 300,58170,895,Average,Low,2022,Used
+Mercedes-Benz,CLS-Class,13692,100789,Moderate,Average,2019,New
+Mercedes-Benz,GLC 300,62770,918,Average,Low,2013,New
+Mercedes-Benz,GLB 250,27998,43361,Moderate,Low,2019,New
+Mercedes-Benz,GLC 300,59330,38,Average,Low,2016,New
+Mercedes-Benz,GLE 450,83670,1330,Average,Low,2024,New
+Mercedes-Benz,AMG GT 43,61998,26188,Average,Low,2022,New
+Mercedes-Benz,GLA 250,16795,67822,Moderate,Moderate,2013,New
+Mercedes-Benz,GLC 300,60680,280,Average,Low,2022,Used
+Mercedes-Benz,GLA 250,53060,843,Average,Low,2017,New
+Mercedes-Benz,GLE 450,82275,1471,Average,Low,2014,Used
+Mercedes-Benz,GLC 300,63305,498,Average,Low,2021,New
+Mercedes-Benz,GL-Class,24998,47269,Moderate,Low,2019,Used
+Mercedes-Benz,CLA 250,28998,51694,Moderate,Moderate,2023,Used
+Mercedes-Benz,GLC 300,58845,216,Average,Low,2022,New
+Mercedes-Benz,GLC 300,59020,228,Average,Low,2025,Used
+Mercedes-Benz,GLB 250,55655,1690,Average,Low,2025,New
+Mercedes-Benz,C-Class,54040,288,Average,Low,2015,New
+Mercedes-Benz,GLE 450,89290,3377,Average,Low,2017,Used
+Mercedes-Benz,C-Class,54140,43,Average,Low,2013,New
+Mercedes-Benz,GLC 300,65635,150,Average,Low,2015,Used
+Mercedes-Benz,Sprinter 2500,48700,74644,Moderate,Moderate,2020,Used
+Mercedes-Benz,GLC 300,61345,360,Average,Low,2019,New
+Mercedes-Benz,C-Class,53970,9,Average,Low,2019,New
+Mercedes-Benz,GLB 250,51890,1212,Average,Low,2013,Used
+Mercedes-Benz,GLE 350,75335,5,Average,Low,2022,Used
+Mercedes-Benz,EQE 350,31997,20047,Moderate,Low,2023,New
+Mercedes-Benz,GLC 300,59110,2976,Average,Low,2018,New
+Mercedes-Benz,A-Class,25998,28344,Moderate,Low,2020,Used
+Mercedes-Benz,GLC 300,67310,621,Average,Low,2019,New
+Mercedes-Benz,GLC 300,63505,2420,Average,Low,2021,New
+Mercedes-Benz,GLC 300,57720,1,Average,Low,2023,New
+Mercedes-Benz,Sprinter 2500,65342,8,Average,Low,2021,Used
+Mercedes-Benz,GLE 350,72870,6,Average,Low,2025,Used
+Mercedes-Benz,GLC 300,65540,1308,Average,Low,2016,Used
+Mercedes-Benz,GLC 300,58615,559,Average,Low,2017,New
+Mercedes-Benz,A-Class,28998,12421,Moderate,Low,2026,Used
+Mercedes-Benz,AMG GLE 53,69990,23169,Average,Low,2023,New
+Mercedes-Benz,GLA 250,49930,1868,Moderate,Low,2021,Used
+Mercedes-Benz,GLA 250,45250,1277,Moderate,Low,2025,New
+Mercedes-Benz,GLC 300,68410,2045,Average,Low,2023,New
+Mercedes-Benz,GLE 450,88790,182,Average,Low,2012,New
+Mercedes-Benz,GLC 300,57865,312,Average,Low,2025,New
+Mercedes-Benz,GLE 350,75935,3,Average,Low,2018,Used
+Mercedes-Benz,GLC 300,57670,971,Average,Low,2013,Used
+Mercedes-Benz,GLE 350,75750,387,Average,Low,2014,New
+Mercedes-Benz,CLA 250,50740,2488,Average,Low,2021,Used
+Mercedes-Benz,GLC 300,67170,2465,Average,Low,2014,New
+Mercedes-Benz,GLC 300,64445,1082,Average,Low,2018,Used
+Mercedes-Benz,GLC 300,58870,1004,Average,Low,2021,Used
+Mercedes-Benz,C-Class,57590,930,Average,Low,2018,Used
+Mercedes-Benz,GLC 300,60450,733,Average,Low,2024,Used
+Mercedes-Benz,GLE 450,83815,6,Average,Low,2013,Used
+Mercedes-Benz,GLC 300,59105,70,Average,Low,2016,New
+Mercedes-Benz,GLC 300,60800,1758,Average,Low,2014,New
+Mercedes-Benz,GLS 450,94285,1090,Average,Low,2014,Used
+Mercedes-Benz,GLC 300,59835,1676,Average,Low,2018,New
+Mercedes-Benz,GLC 300,57655,88,Average,Low,2013,Used
+Mercedes-Benz,GLC 300,62685,894,Average,Low,2018,New
+Mercedes-Benz,GLC 300,60050,1512,Average,Low,2025,New
+Mercedes-Benz,GLS 450,49998,27857,Moderate,Low,2013,New
+Mercedes-Benz,EQE 350,44990,13448,Moderate,Low,2015,New
+Mercedes-Benz,GLE 450,90820,337,Average,Low,2015,New
+Mercedes-Benz,GLC 300,59145,951,Average,Low,2022,New
+Mercedes-Benz,GLC 300,62060,224,Average,Low,2016,New
+Mercedes-Benz,GLC 300,54505,3720,Average,Low,2022,New
+Mercedes-Benz,GLE 350,76100,9,Average,Low,2016,New
+Mercedes-Benz,Sprinter 2500,62375,367,Average,Low,2020,New
+Mercedes-Benz,Sprinter 2500,54605,1726,Average,Low,2013,New
+Mercedes-Benz,GLC 300,72900,991,Average,Low,2014,Used
+Mercedes-Benz,GLA 250,49445,6,Moderate,Low,2023,Used
+Mercedes-Benz,GLC 300,63170,1490,Average,Low,2026,Used
+Mercedes-Benz,GLC 300,60225,2836,Average,Low,2017,New
+Mercedes-Benz,E-Class,76710,663,Average,Low,2023,New
+Mercedes-Benz,GLC 300,64785,1783,Average,Low,2024,Used
+Mercedes-Benz,GLC 300,57935,7,Average,Low,2017,Used
+Mercedes-Benz,GLC 300,59890,2349,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,58455,765,Average,Low,2022,New
+Mercedes-Benz,GLE 350,75065,1744,Average,Low,2021,New
+Mercedes-Benz,GLC 300,55865,10,Average,Low,2023,New
+Mercedes-Benz,GLC 300,63055,1080,Average,Low,2021,Used
+Mercedes-Benz,GLA 250,51130,7,Average,Low,2016,New
+Mercedes-Benz,GLC 300,55620,972,Average,Low,2022,New
+Mercedes-Benz,GLC 300,57745,2890,Average,Low,2024,New
+Mercedes-Benz,GL-Class,24998,47269,Moderate,Low,2013,New
+Mercedes-Benz,AMG GLE 53,57500,44109,Average,Low,2025,New
+Mercedes-Benz,C-Class,59990,282,Average,Low,2014,New
+Mercedes-Benz,GLC 300,61605,2201,Average,Low,2016,Used
+Mercedes-Benz,GLS 450,93685,392,Average,Low,2014,New
+Mercedes-Benz,GLC 300,72105,2062,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,63740,784,Average,Low,2016,Used
+Mercedes-Benz,GLC 300,62890,1242,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,62355,2274,Average,Low,2015,New
+Mercedes-Benz,GLA 250,49250,10,Moderate,Low,2012,New
+Mercedes-Benz,GLC 300,60605,301,Average,Low,2014,New
+Mercedes-Benz,GLS 450,96500,1079,Average,Low,2015,New
+Mercedes-Benz,Sprinter 2500,59799,8,Average,Low,2025,New
+Mercedes-Benz,GLC 300,64295,3004,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,64890,355,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,64235,1322,Average,Low,2025,New
+Mercedes-Benz,GLC 300,61555,2136,Average,Low,2025,New
+Mercedes-Benz,GLC 300,61050,4003,Average,Low,2014,Used
+Mercedes-Benz,GLS 450,98870,4,Average,Low,2023,New
+Mercedes-Benz,GLE 450,77885,254,Average,Low,2022,New
+Mercedes-Benz,AMG GLA 35,66430,179,Average,Low,2026,New
+Mercedes-Benz,GLE 350,74180,1189,Average,Low,2019,Used
+Mercedes-Benz,GLC 300,63915,6,Average,Low,2020,New
+Mercedes-Benz,AMG GLE 53,95945,1547,Average,Low,2013,New
+Mercedes-Benz,E-Class,37998,28053,Moderate,Low,2020,New
+Mercedes-Benz,GLE 350,22998,57395,Moderate,Moderate,2020,New
+Mercedes-Benz,GLA 250,45250,438,Moderate,Low,2019,New
+Mercedes-Benz,GLC 300,59690,2725,Average,Low,2017,Used
+Mercedes-Benz,GLC 300,59040,1757,Average,Low,2012,New
+Mercedes-Benz,C-Class,60990,3569,Average,Low,2013,Used
+Mercedes-Benz,C-Class,54040,173,Average,Low,2023,New
+Mercedes-Benz,C-Class,64160,1296,Average,Low,2012,Used
+Mercedes-Benz,GLC 300,59335,292,Average,Low,2018,Used
+Mercedes-Benz,GLC 300,59990,8,Average,Low,2015,New
+Mercedes-Benz,GLC 300,54505,4980,Average,Low,2012,Used
+Mercedes-Benz,GLB 250,53675,14,Average,Low,2018,Used
+Mercedes-Benz,GLC 300,54820,2085,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,60555,139,Average,Low,2024,New
+Mercedes-Benz,C-Class,57490,221,Average,Low,2023,New
+Mercedes-Benz,CLA 250,57690,1266,Average,Low,2013,Used
+Mercedes-Benz,GLE 350,73700,6939,Average,Low,2019,Used
+Mercedes-Benz,GLS 450,100955,1949,above-avg,Low,2026,New
+Mercedes-Benz,GLA 250,49745,10,Moderate,Low,2019,New
+Mercedes-Benz,GLS 450,101335,1562,above-avg,Low,2014,Used
+Mercedes-Benz,GLE 350,73965,7,Average,Low,2016,New
+Mercedes-Benz,GLC 300,66870,1278,Average,Low,2019,Used
+Mercedes-Benz,C-Class,58040,45,Average,Low,2016,Used
+Mercedes-Benz,GLE 350,79370,1961,Average,Low,2017,Used
+Mercedes-Benz,E-Class,55780,16075,Average,Low,2020,Used
+Mercedes-Benz,GLC 300,41998,12851,Moderate,Low,2022,New
+Mercedes-Benz,GLC 300,57705,3716,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,63505,1191,Average,Low,2015,New
+Mercedes-Benz,GLE 350,77780,7,Average,Low,2026,New
+Mercedes-Benz,GLE 350,75365,2179,Average,Low,2015,Used
+Mercedes-Benz,GLC 300,60090,2755,Average,Low,2025,Used
+Mercedes-Benz,GLC 300,58155,1606,Average,Low,2023,Used
+Mercedes-Benz,GLC 300,61300,2684,Average,Low,2020,Used
+Mercedes-Benz,GLC 300,61470,669,Average,Low,2013,New
+Mercedes-Benz,CLA 250,49625,2366,Moderate,Low,2022,New
+Mercedes-Benz,GLC 300,70330,8,Average,Low,2014,Used
+Mercedes-Benz,GLS 580,50888,41871,Average,Low,2015,New
+Mercedes-Benz,EQS 580,59980,25167,Average,Low,2016,Used
+Mercedes-Benz,AMG GT,124800,27166,above-avg,Low,2018,Used
+Mercedes-Benz,AMG GLE 43,34900,63592,Moderate,Moderate,2021,New
+Mercedes-Benz,AMG GLE 53,76987,10666,Average,Low,2020,Used
+Mercedes-Benz,E-Class,18400,74410,Moderate,Moderate,2017,New
+Mercedes-Benz,GLE 350,48350,58975,Moderate,Moderate,2013,New
+Mercedes-Benz,AMG GLB 35,25990,69928,Moderate,Moderate,2019,Used
+Mercedes-Benz,GLE-Class,17295,75019,Moderate,Moderate,2016,Used
+Mercedes-Benz,AMG E 63,71998,23747,Average,Low,2026,Used
+Mercedes-Benz,AMG SL 43,69995,7810,Average,Low,2019,New
+Mercedes-Benz,AMG GLE,25995,92021,Moderate,Moderate,2019,New
+Mercedes-Benz,C-Class,21998,68880,Moderate,Moderate,2023,New
+Mercedes-Benz,A-Class,23998,41033,Moderate,Low,2023,Used
+Mercedes-Benz,GLK-Class,13995,117458,Moderate,Average,2023,Used
+Mercedes-Benz,GLK-Class,7499,123840,Cheap,Average,2025,Used
+Mercedes-Benz,CL-Class,12997,68348,Moderate,Moderate,2019,Used
+Mercedes-Benz,GLK-Class,13800,78813,Moderate,Moderate,2021,New
+Mercedes-Benz,A-Class,15979,89081,Moderate,Moderate,2012,New
+Mercedes-Benz,GLK-Class,8600,108125,Cheap,Average,2018,New
+Mercedes-Benz,AMG SL 55,169120,10,dear,Low,2018,New
+Mercedes-Benz,AMG E 43,34888,43555,Moderate,Low,2021,New
+Mercedes-Benz,CLK-Class,9395,87649,Cheap,Moderate,2023,New
+Mercedes-Benz,AMG SL 55,167880,18,dear,Low,2014,Used
+Mercedes-Benz,AMG E 63,129999,26472,above-avg,Low,2020,Used
+Mercedes-Benz,G-Class,96900,41590,Average,Low,2022,Used
+Mercedes-Benz,Maybach SL 680 Monogram Series,255888,343,very expensive,Low,2015,Used
+Mercedes-Benz,AMG SL 55,181990,1,dear,Low,2025,New
+Mercedes-Benz,AMG SL 55,167930,12,dear,Low,2014,New
+Mercedes-Benz,AMG SL 55,164705,10,dear,Low,2019,New
+Mercedes-Benz,AMG SL 55,160615,12,dear,Low,2020,New
+Mercedes-Benz,GLK-Class,5999,169815,Cheap,Average,2026,New
+Mercedes-Benz,GLK-Class,16500,48488,Moderate,Low,2024,New
+Mercedes-Benz,Maybach S,60999,38501,Average,Low,2019,Used
+Mercedes-Benz,AMG GLE 43,31620,80393,Moderate,Moderate,2018,Used
+Mercedes-Benz,GLE 450 Plug-In Hybrid,52999,19642,Average,Low,2025,New
+Mercedes-Benz,SL-Class,22347,51918,Moderate,Moderate,2015,Used
+Mercedes-Benz,GLC 300,41998,12851,Moderate,Low,2024,New
